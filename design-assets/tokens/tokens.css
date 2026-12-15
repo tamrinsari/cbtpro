@@ -1,0 +1,265 @@
+/* ==========================================================================
+   EXAMON DESIGN SYSTEM — MASTER DESIGN TOKENS (v2.0.291)
+   Extracted & measured directly from web ExamON/css/{app,onboarding,bug-report,fonts}.css
+   Portable for any web, hybrid (Capacitor/PWA), or cross-platform application.
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------------
+     1. BRAND & ACCENT PALETTE
+     ------------------------------------------------------------------------ */
+  --ex-indigo-50:  #eef2ff;
+  --ex-indigo-100: #e0e7ff;
+  --ex-indigo-200: #c7d2fe;
+  --ex-indigo-300: #a5b4fc;
+  --ex-indigo-400: #818cf8;
+  --ex-indigo-500: #6366f1;
+  --ex-indigo-600: #4f46e5; /* Primary Brand / Theme Color */
+  --ex-indigo-700: #4338ca;
+  --ex-indigo-800: #3730a3;
+  --ex-indigo-900: #312e81;
+  --ex-indigo-950: #1e1b4b;
+
+  --ex-royal-sidebar: #2b369e; /* Legacy Sidebar & Active Exam Header */
+
+  --ex-blue-50:    #eff6ff;
+  --ex-blue-100:   #dbeafe;
+  --ex-blue-400:   #60a5fa;
+  --ex-blue-500:   #3b82f6;
+  --ex-blue-600:   #2563eb;
+  --ex-blue-700:   #1d4ed8;
+  --ex-blue-800:   #1e40af;
+  --ex-blue-900:   #1e3a8a;
+
+  --ex-violet-400: #a78bfa;
+  --ex-violet-500: #8b5cf6;
+  --ex-violet-600: #7c3aed;
+  --ex-purple-600: #9333ea;
+  --ex-purple-700: #7e22ce;
+
+  /* Academic Gold / Amber Accents */
+  --ex-gold-50:    #fffbeb;
+  --ex-gold-100:   #fef3c7;
+  --ex-gold-200:   #fde68a;
+  --ex-gold-300:   #fcd34d;
+  --ex-gold-400:   #fbbf24;
+  --ex-gold-500:   #f59e0b;
+  --ex-gold-600:   #d97706; /* Brand Gold ("On" highlight) */
+  --ex-gold-700:   #b45309;
+  --ex-yellow-200: #fef08a; /* Fallback squircle icon foreground */
+  --ex-yellow-400: #facc15; /* Exam timer capsule text */
+
+  /* ------------------------------------------------------------------------
+     2. SEMANTIC & STATUS COLORS
+     ------------------------------------------------------------------------ */
+  --ex-emerald-50:  #ecfdf5;
+  --ex-emerald-100: #d1fae5;
+  --ex-emerald-200: #a7f3d0;
+  --ex-emerald-400: #34d399;
+  --ex-emerald-500: #10b981;
+  --ex-emerald-600: #059669;
+  --ex-emerald-700: #047857;
+  --ex-emerald-800: #065f46;
+  --ex-emerald-900: #064e3b;
+
+  --ex-teal-500:    #14b8a6;
+  --ex-teal-600:    #0d9488;
+  --ex-teal-700:    #0f766e;
+
+  --ex-sky-400:     #38bdf8;
+  --ex-sky-600:     #0284c7;
+  --ex-sky-700:     #0369a1;
+  --ex-cyan-600:    #0891b2;
+  --ex-cyan-700:    #0e7490;
+
+  --ex-orange-500:  #f97316;
+  --ex-orange-600:  #ea580c;
+  --ex-orange-700:  #c2410c;
+  --ex-brown-700:   #9a3412;
+  --ex-brown-800:   #7c2d12;
+
+  --ex-rose-50:     #fef2f2;
+  --ex-rose-200:    #fecaca;
+  --ex-rose-500:    #f43f5e;
+  --ex-rose-600:    #e11d48;
+  --ex-rose-700:    #be123c;
+  --ex-red-500:     #ef4444;
+  --ex-red-600:     #dc2626;
+  --ex-red-700:     #b91c1c;
+
+  --ex-wa-500:      #22c55e;
+  --ex-wa-600:      #16a34a;
+
+  /* ------------------------------------------------------------------------
+     3. NEUTRALS & SURFACES (Tailwind Slate Scale)
+     ------------------------------------------------------------------------ */
+  --ex-white:       #ffffff;
+  --ex-slate-50:    #f8fafc; /* Primary app canvas background */
+  --ex-slate-100:   #f1f5f9; /* Secondary dashboard background / subtle divider */
+  --ex-slate-200:   #e2e8f0; /* Default card & table border */
+  --ex-slate-300:   #cbd5e1; /* Input border & scrollbar thumb */
+  --ex-slate-400:   #94a3b8; /* Muted icon / placeholder / caption */
+  --ex-slate-500:   #64748b; /* Secondary text / Cancel CTA */
+  --ex-slate-600:   #475569; /* Tertiary text / Chip label */
+  --ex-slate-700:   #334155; /* Primary body text */
+  --ex-slate-800:   #1e293b; /* Headings & dark cards */
+  --ex-slate-900:   #0f172a; /* Dark canvas / Splash / Login backdrop */
+  --ex-slate-950:   #020617; /* Deepest dark accent */
+  --ex-obsidian:    #090d16; /* Video / QR viewfinder dark surface */
+
+  --ex-surface-canvas:   var(--ex-slate-50);
+  --ex-surface-app:      var(--ex-slate-100);
+  --ex-surface-card:     var(--ex-white);
+  --ex-surface-glass:    rgba(255, 255, 255, 0.82);
+  --ex-surface-glass-hi: rgba(255, 255, 255, 0.94);
+  --ex-surface-lavender: #f5f3ff;
+  --ex-border-subtle:    #f1f5f9;
+  --ex-border-default:   rgba(226, 232, 240, 0.8);
+  --ex-border-strong:    #cbd5e1;
+  --ex-border-focus:     #6366f1;
+
+  --ex-text-primary:     #0f172a;
+  --ex-text-body:        #334155;
+  --ex-text-secondary:   #475569;
+  --ex-text-muted:       #64748b;
+  --ex-text-subtle:      #94a3b8;
+  --ex-text-inverse:     #ffffff;
+
+  /* ------------------------------------------------------------------------
+     4. SIGNATURE GRADIENTS
+     ------------------------------------------------------------------------ */
+  --ex-grad-brand-cta:       linear-gradient(135deg, #4338ca 0%, #4f46e5 50%, #7c3aed 100%);
+  --ex-grad-hero-admin:      linear-gradient(135deg, #1e3a8a 0%, #2563eb 50%, #4338ca 100%);
+  --ex-grad-hero-student:    linear-gradient(135deg, #312e81 0%, #0f172a 55%, #020617 100%);
+  --ex-grad-hero-academic:   linear-gradient(140deg, #064e3b 0%, #065f46 45%, #047857 100%);
+  --ex-grad-onboarding-hdr:  linear-gradient(165deg, #1e1b4b 0%, #312e81 40%, #4338ca 75%, #6366f1 100%);
+  --ex-grad-login-backdrop:  radial-gradient(circle at 50% 10%, #1e1b4b 0%, #0f172a 65%, #020617 100%);
+  --ex-grad-menu-tile-webp:  linear-gradient(145deg, #ffffff 0%, #eef2ff 100%);
+  --ex-grad-ai-button:       linear-gradient(to right, #9333ea, #4f46e5);
+  --ex-grad-bug-fab:         linear-gradient(135deg, #6366f1 0%, #4f46e5 50%, #4338ca 100%);
+  --ex-grad-gold:            linear-gradient(135deg, #fde68a 0%, #f59e0b 50%, #d97706 100%);
+
+  /* Dashboard KPI Card Gradients */
+  --ex-grad-stat-blue:       linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  --ex-grad-stat-emerald:    linear-gradient(135deg, #10b981 0%, #059669 100%);
+  --ex-grad-stat-purple:     linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%);
+  --ex-grad-stat-orange:     linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+
+  /* Ranking Podium Gradients */
+  --ex-grad-rank-gold:       linear-gradient(160deg, #f59e0b 0%, #d97706 50%, #b45309 100%);
+  --ex-grad-rank-silver:     linear-gradient(160deg, #94a3b8 0%, #64748b 60%, #475569 100%);
+  --ex-grad-rank-bronze:     linear-gradient(160deg, #ea580c 0%, #c2410c 60%, #9a3412 100%);
+
+  /* 12 Fallback Menu Squircle Gradients */
+  --ex-grad-menu-emerald:    linear-gradient(145deg, #059669 0%, #047857 100%);
+  --ex-grad-menu-teal:       linear-gradient(145deg, #0d9488 0%, #0f766e 100%);
+  --ex-grad-menu-orange:     linear-gradient(145deg, #ea580c 0%, #c2410c 100%);
+  --ex-grad-menu-purple:     linear-gradient(145deg, #9333ea 0%, #7e22ce 100%);
+  --ex-grad-menu-blue:       linear-gradient(145deg, #2563eb 0%, #1d4ed8 100%);
+  --ex-grad-menu-red:        linear-gradient(145deg, #e11d48 0%, #be123c 100%);
+  --ex-grad-menu-sky:        linear-gradient(145deg, #0284c7 0%, #0369a1 100%);
+  --ex-grad-menu-brown:      linear-gradient(145deg, #9a3412 0%, #7c2d12 100%);
+  --ex-grad-menu-indigo:     linear-gradient(145deg, #4f46e5 0%, #4338ca 100%);
+  --ex-grad-menu-slate:      linear-gradient(145deg, #475569 0%, #334155 100%);
+  --ex-grad-menu-amber:      linear-gradient(145deg, #d97706 0%, #b45309 100%);
+  --ex-grad-menu-cyan:       linear-gradient(145deg, #0891b2 0%, #0e7490 100%);
+
+  /* ------------------------------------------------------------------------
+     5. TYPOGRAPHY
+     ------------------------------------------------------------------------ */
+  --ex-font-sans:     'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ex-font-jakarta:  'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ex-font-heading:  'Poppins', 'Inter', system-ui, sans-serif;
+  --ex-font-brand:    'Roboto Slab', 'Rockwell', 'Arvo', Georgia, serif;
+  --ex-font-display:  'Playfair Display', 'Merriweather', Georgia, serif;
+  --ex-font-mono:     'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --ex-font-arabic:   'Amiri', 'Traditional Arabic', 'Scheherazade New', serif;
+
+  --ex-text-2xs: 0.625rem;  /* 10px — Micro labels, bottom nav captions, badges */
+  --ex-text-xs:  0.6875rem; /* 11px — Grid menu label, metadata */
+  --ex-text-sm:  0.75rem;   /* 12px — Secondary text, table headers */
+  --ex-text-md:  0.875rem;  /* 14px — MINIMUM input font-size (anti Android auto-zoom) */
+  --ex-text-base: 0.9375rem;/* 15px — Primary CTA button text */
+  --ex-text-lg:  1.125rem;  /* 18px — Section title / Hero name */
+  --ex-text-xl:  1.25rem;   /* 20px — Card Hero heading */
+  --ex-text-2xl: 1.5rem;    /* 24px — KPI numeric figure */
+  --ex-text-3xl: 1.625rem;  /* 26px — Onboarding display header */
+
+  /* ------------------------------------------------------------------------
+     6. SPACING, RADII & DIMENSIONS
+     ------------------------------------------------------------------------ */
+  --ex-radius-xs:    8px;
+  --ex-radius-sm:    10px;
+  --ex-radius-md:    12px;
+  --ex-radius-lg:    16px;  /* Dashboard card, icon squircle */
+  --ex-radius-xl:    20px;  /* Menu grid card, ranking card, modal sheet */
+  --ex-radius-2xl:   24px;  /* Bug modal, desktop hero */
+  --ex-radius-3xl:   28px;  /* Login card, Floating iOS Bottom Dock */
+  --ex-radius-pill:  9999px;
+
+  --ex-touch-min:            36px;
+  --ex-touch-comfort:        44px;
+  --ex-input-height:         42px;
+  --ex-input-height-onb:     52px;
+  --ex-menu-tile-size:       58px;
+  --ex-menu-tile-fallback:   52px;
+  --ex-header-height:        64px;
+  --ex-dock-width:           360px;
+  --ex-dock-width-xl:        380px;
+  --ex-bottom-nav-height:    64px;
+  --ex-bottom-clearance:     calc(115px + env(safe-area-inset-bottom, 0px));
+
+  /* ------------------------------------------------------------------------
+     7. ELEVATION, SHADOWS & FILTERS
+     ------------------------------------------------------------------------ */
+  --ex-shadow-xs:        0 1px 3px rgba(15, 23, 42, 0.06);
+  --ex-shadow-card:      0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+  --ex-shadow-card-hover:0 12px 20px -5px rgba(0, 0, 0, 0.06), 0 4px 6px -2px rgba(0, 0, 0, 0.03);
+  --ex-shadow-menu-item: 0 4px 14px -3px rgba(15, 23, 42, 0.05), 0 1px 3px rgba(0, 0, 0, 0.02);
+  --ex-shadow-menu-icon: 0 6px 14px -4px rgba(15, 23, 42, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.98);
+  --ex-shadow-btn-cta:   0 10px 25px -3px rgba(79, 70, 229, 0.45), 0 4px 6px -2px rgba(79, 70, 229, 0.2);
+  --ex-shadow-dock:      0 16px 36px -6px rgba(15, 23, 42, 0.16), 0 4px 14px -2px rgba(15, 23, 42, 0.08), inset 0 1px 1px 0 rgba(255, 255, 255, 0.95);
+  --ex-shadow-modal:     0 25px 50px -12px rgba(15, 23, 42, 0.25), 0 0 0 1px rgba(15, 23, 42, 0.05);
+  --ex-shadow-focus:     0 0 0 4px rgba(99, 102, 241, 0.15);
+
+  /* Frameless Alpha Contour Logo Glow */
+  --ex-filter-logo-dark-bg:
+    drop-shadow(0 0 1.5px rgba(255, 255, 255, 0.98))
+    drop-shadow(0 0 6px rgba(255, 255, 255, 0.75))
+    drop-shadow(0 0 14px rgba(99, 102, 241, 0.5))
+    drop-shadow(0 6px 16px rgba(15, 23, 42, 0.22));
+
+  --ex-filter-logo-light-bg:
+    contrast(1.08) saturate(1.1)
+    drop-shadow(0 0 1px rgba(15, 23, 42, 0.28))
+    drop-shadow(0 2px 5px rgba(15, 23, 42, 0.18));
+
+  --ex-filter-menu-webp:
+    drop-shadow(0 3px 6px rgba(15, 23, 42, 0.16)) contrast(1.04) saturate(1.06);
+
+  /* ------------------------------------------------------------------------
+     8. MOTION & Z-INDEX LAYERS
+     ------------------------------------------------------------------------ */
+  --ex-ease-smooth:   cubic-bezier(0.4, 0, 0.2, 1);
+  --ex-ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ex-ease-spring:   cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ex-dur-fast:      150ms;
+  --ex-dur-base:      200ms;
+  --ex-dur-medium:    250ms;
+  --ex-dur-slow:      350ms;
+
+  --ex-z-base:        1;
+  --ex-z-sticky:      20;
+  --ex-z-header:      30;
+  --ex-z-fab-nav:     40;
+  --ex-z-modal:       50;
+  --ex-z-loading:     60;
+  --ex-z-offline:     75;
+  --ex-z-bottom-nav:  100;
+  --ex-z-violation:   100;
+  --ex-z-gatekeeper:  110;
+  --ex-z-login-gate:  200;
+  --ex-z-bug-fab:     9998;
+  --ex-z-activity:    9999;
+  --ex-z-bug-modal:   10000;
+}

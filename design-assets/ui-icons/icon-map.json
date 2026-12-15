@@ -1,0 +1,493 @@
+{
+  "iconFontLibrary": {
+    "name": "Font Awesome Free",
+    "version": "6.4.0",
+    "sourceCss": "web ExamON/css/all.min.css",
+    "webfonts": [
+      "fa-solid-900.woff2",
+      "fa-solid-900.ttf",
+      "fa-regular-400.woff2",
+      "fa-regular-400.ttf",
+      "fa-brands-400.woff2",
+      "fa-brands-400.ttf"
+    ],
+    "totalUniqueClassesInCodebase": 302
+  },
+  "spriteFile": "ui-icons/icons-sprite.svg",
+  "systemIcons": [
+    {
+      "id": "icon-home",
+      "name": "home",
+      "category": "Navigation",
+      "faClass": "fas fa-home",
+      "svgFile": "ui-icons/system/home.svg",
+      "usage": "Bottom Dock Beranda, Master Dock Home"
+    },
+    {
+      "id": "icon-globe",
+      "name": "globe",
+      "category": "Navigation",
+      "faClass": "fas fa-globe",
+      "svgFile": "ui-icons/system/globe.svg",
+      "usage": "Bottom Dock Web Browser, Portal Cloudflare"
+    },
+    {
+      "id": "icon-user-circle",
+      "name": "user-circle",
+      "category": "Navigation",
+      "faClass": "fas fa-user-circle",
+      "svgFile": "ui-icons/system/user-circle.svg",
+      "usage": "Bottom Dock Profil, Header Profile"
+    },
+    {
+      "id": "icon-sign-out",
+      "name": "sign-out",
+      "category": "Navigation",
+      "faClass": "fas fa-sign-out-alt",
+      "svgFile": "ui-icons/system/sign-out.svg",
+      "usage": "Bottom Dock Keluar, Header Logout, Dock Logout"
+    },
+    {
+      "id": "icon-sign-in",
+      "name": "sign-in",
+      "category": "Navigation",
+      "faClass": "fas fa-sign-in-alt",
+      "svgFile": "ui-icons/system/sign-in.svg",
+      "usage": "Login CTA Button"
+    },
+    {
+      "id": "icon-columns",
+      "name": "columns",
+      "category": "Navigation",
+      "faClass": "fas fa-columns",
+      "svgFile": "ui-icons/system/columns.svg",
+      "usage": "Toggle Split-Screen Master Dock (Layar Lebar)"
+    },
+    {
+      "id": "icon-th-large",
+      "name": "th-large",
+      "category": "Navigation",
+      "faClass": "fas fa-th-large",
+      "svgFile": "ui-icons/system/th-large.svg",
+      "usage": "Menu Aplikasi Header, Exam Nav Drawer FAB"
+    },
+    {
+      "id": "icon-arrow-left",
+      "name": "arrow-left",
+      "category": "Navigation",
+      "faClass": "fas fa-arrow-left",
+      "svgFile": "ui-icons/system/arrow-left.svg",
+      "usage": "Back Button, Soal Sebelumnya, Beranda Penuh"
+    },
+    {
+      "id": "icon-arrow-right",
+      "name": "arrow-right",
+      "category": "Navigation",
+      "faClass": "fas fa-arrow-right",
+      "svgFile": "ui-icons/system/arrow-right.svg",
+      "usage": "Next Button, Soal Selanjutnya, Footer Link"
+    },
+    {
+      "id": "icon-chevron-down",
+      "name": "chevron-down",
+      "category": "Navigation",
+      "faClass": "fas fa-chevron-down",
+      "svgFile": "ui-icons/system/chevron-down.svg",
+      "usage": "Sidebar Dropdown, Ranking Accordion Toggle"
+    },
+    {
+      "id": "icon-chevron-right",
+      "name": "chevron-right",
+      "category": "Navigation",
+      "faClass": "fas fa-chevron-right",
+      "svgFile": "ui-icons/system/chevron-right.svg",
+      "usage": "List Row Disclosure, Grading Next Student"
+    },
+    {
+      "id": "icon-chevron-left",
+      "name": "chevron-left",
+      "category": "Navigation",
+      "faClass": "fas fa-chevron-left",
+      "svgFile": "ui-icons/system/chevron-left.svg",
+      "usage": "Grading Prev Student, Carousel Prev"
+    },
+    {
+      "id": "icon-graduation-cap",
+      "name": "graduation-cap",
+      "category": "Brand & Roles",
+      "faClass": "fas fa-graduation-cap",
+      "svgFile": "ui-icons/system/graduation-cap.svg",
+      "usage": "Header Brand Icon, Menu Utama Heading"
+    },
+    {
+      "id": "icon-user-graduate",
+      "name": "user-graduate",
+      "category": "Brand & Roles",
+      "faClass": "fas fa-user-graduate",
+      "svgFile": "ui-icons/system/user-graduate.svg",
+      "usage": "Role Siswa Badge, Student Hero Watermark"
+    },
+    {
+      "id": "icon-chalkboard-teacher",
+      "name": "chalkboard-teacher",
+      "category": "Brand & Roles",
+      "faClass": "fas fa-chalkboard-teacher",
+      "svgFile": "ui-icons/system/chalkboard-teacher.svg",
+      "usage": "Role Guru / Admin Login & Onboarding"
+    },
+    {
+      "id": "icon-user-shield",
+      "name": "user-shield",
+      "category": "Brand & Roles",
+      "faClass": "fas fa-user-shield",
+      "svgFile": "ui-icons/system/user-shield.svg",
+      "usage": "Mode Akses Admin, Kebijakan Privasi"
+    },
+    {
+      "id": "icon-users",
+      "name": "users",
+      "category": "Brand & Roles",
+      "faClass": "fas fa-users",
+      "svgFile": "ui-icons/system/users.svg",
+      "usage": "Kelas Badges, Jumlah Peserta"
+    },
+    {
+      "id": "icon-bell",
+      "name": "bell",
+      "category": "Header & Controls",
+      "faClass": "fas fa-bell",
+      "svgFile": "ui-icons/system/bell.svg",
+      "usage": "Admin Notification Bell"
+    },
+    {
+      "id": "icon-qrcode",
+      "name": "qrcode",
+      "category": "Header & Controls",
+      "faClass": "fas fa-qrcode",
+      "svgFile": "ui-icons/system/qrcode.svg",
+      "usage": "QR Database Button, Onboarding Scan Badge"
+    },
+    {
+      "id": "icon-camera",
+      "name": "camera",
+      "category": "Header & Controls",
+      "faClass": "fas fa-camera",
+      "svgFile": "ui-icons/system/camera.svg",
+      "usage": "Onboarding Scan Kamera QR"
+    },
+    {
+      "id": "icon-plus",
+      "name": "plus",
+      "category": "Actions",
+      "faClass": "fas fa-plus",
+      "svgFile": "ui-icons/system/plus.svg",
+      "usage": "Tambah Data / Tambah Soal / Buat Jadwal"
+    },
+    {
+      "id": "icon-save",
+      "name": "save",
+      "category": "Actions",
+      "faClass": "fas fa-save",
+      "svgFile": "ui-icons/system/save.svg",
+      "usage": "Simpan Perubahan / Simpan Nilai"
+    },
+    {
+      "id": "icon-edit",
+      "name": "edit",
+      "category": "Actions",
+      "faClass": "fas fa-pen-to-square",
+      "svgFile": "ui-icons/system/edit.svg",
+      "usage": "Edit Item / Koreksi"
+    },
+    {
+      "id": "icon-trash",
+      "name": "trash",
+      "category": "Actions",
+      "faClass": "fas fa-trash-alt",
+      "svgFile": "ui-icons/system/trash.svg",
+      "usage": "Hapus Item / Hapus Gambar"
+    },
+    {
+      "id": "icon-search",
+      "name": "search",
+      "category": "Actions",
+      "faClass": "fas fa-search",
+      "svgFile": "ui-icons/system/search.svg",
+      "usage": "Pencarian Siswa / Bank Soal / Ranking"
+    },
+    {
+      "id": "icon-filter",
+      "name": "filter",
+      "category": "Actions",
+      "faClass": "fas fa-filter",
+      "svgFile": "ui-icons/system/filter.svg",
+      "usage": "Filter Jenjang / Kelas / Mapel"
+    },
+    {
+      "id": "icon-sync",
+      "name": "sync",
+      "category": "Actions",
+      "faClass": "fas fa-sync-alt",
+      "svgFile": "ui-icons/system/sync.svg",
+      "usage": "Refresh Dashboard / Sinkronisasi Data"
+    },
+    {
+      "id": "icon-copy",
+      "name": "copy",
+      "category": "Actions",
+      "faClass": "fas fa-copy",
+      "svgFile": "ui-icons/system/copy.svg",
+      "usage": "Salin Link / Token / Soal"
+    },
+    {
+      "id": "icon-download",
+      "name": "download",
+      "category": "Actions",
+      "faClass": "fas fa-download",
+      "svgFile": "ui-icons/system/download.svg",
+      "usage": "Unduh File / Pasang PWA"
+    },
+    {
+      "id": "icon-cloud-upload",
+      "name": "cloud-upload",
+      "category": "Actions",
+      "faClass": "fas fa-cloud-upload-alt",
+      "svgFile": "ui-icons/system/cloud-upload.svg",
+      "usage": "Upload Dropzone, Cloud Sync"
+    },
+    {
+      "id": "icon-print",
+      "name": "print",
+      "category": "Actions",
+      "faClass": "fas fa-print",
+      "svgFile": "ui-icons/system/print.svg",
+      "usage": "Cetak Kartu / Berita Acara / Nilai"
+    },
+    {
+      "id": "icon-eye",
+      "name": "eye",
+      "category": "Actions",
+      "faClass": "fas fa-eye",
+      "svgFile": "ui-icons/system/eye.svg",
+      "usage": "Pratinjau Soal / Show Password"
+    },
+    {
+      "id": "icon-eye-slash",
+      "name": "eye-slash",
+      "category": "Actions",
+      "faClass": "fas fa-eye-slash",
+      "svgFile": "ui-icons/system/eye-slash.svg",
+      "usage": "Hide Password"
+    },
+    {
+      "id": "icon-paper-plane",
+      "name": "paper-plane",
+      "category": "Actions",
+      "faClass": "fas fa-paper-plane",
+      "svgFile": "ui-icons/system/paper-plane.svg",
+      "usage": "Kirim Laporan / Kirim Pesan"
+    },
+    {
+      "id": "icon-times",
+      "name": "times",
+      "category": "Actions",
+      "faClass": "fas fa-times",
+      "svgFile": "ui-icons/system/times.svg",
+      "usage": "Tutup Modal / Batal / Clear Search"
+    },
+    {
+      "id": "icon-check",
+      "name": "check",
+      "category": "Actions",
+      "faClass": "fas fa-check",
+      "svgFile": "ui-icons/system/check.svg",
+      "usage": "Selesai Ujian / Konfirmasi"
+    },
+    {
+      "id": "icon-check-circle",
+      "name": "check-circle",
+      "category": "Status",
+      "faClass": "fas fa-check-circle",
+      "svgFile": "ui-icons/system/check-circle.svg",
+      "usage": "Status Aktif / Selesai / Simpan Otomatis"
+    },
+    {
+      "id": "icon-exclamation-triangle",
+      "name": "exclamation-triangle",
+      "category": "Status",
+      "faClass": "fas fa-exclamation-triangle",
+      "svgFile": "ui-icons/system/exclamation-triangle.svg",
+      "usage": "Peringatan Koneksi / Warning Alert"
+    },
+    {
+      "id": "icon-info-circle",
+      "name": "info-circle",
+      "category": "Status",
+      "faClass": "fas fa-info-circle",
+      "svgFile": "ui-icons/system/info-circle.svg",
+      "usage": "Info Box / Tooltip"
+    },
+    {
+      "id": "icon-spinner",
+      "name": "spinner",
+      "category": "Status",
+      "faClass": "fas fa-circle-notch",
+      "svgFile": "ui-icons/system/spinner.svg",
+      "usage": "Loading Spinner (animate-spin)"
+    },
+    {
+      "id": "icon-lock",
+      "name": "lock",
+      "category": "Security & Exam",
+      "faClass": "fas fa-lock",
+      "svgFile": "ui-icons/system/lock.svg",
+      "usage": "Lock Feature Badge, Password Input, Gatekeeper"
+    },
+    {
+      "id": "icon-lock-open",
+      "name": "lock-open",
+      "category": "Security & Exam",
+      "faClass": "fas fa-lock-open",
+      "svgFile": "ui-icons/system/lock-open.svg",
+      "usage": "PIN Sesi Ujian, Unlock Ruang"
+    },
+    {
+      "id": "icon-shield-halved",
+      "name": "shield-halved",
+      "category": "Security & Exam",
+      "faClass": "fas fa-shield-halved",
+      "svgFile": "ui-icons/system/shield-halved.svg",
+      "usage": "Anti-Cheat Badge, Security Indicator"
+    },
+    {
+      "id": "icon-stopwatch",
+      "name": "stopwatch",
+      "category": "Security & Exam",
+      "faClass": "fas fa-stopwatch",
+      "svgFile": "ui-icons/system/stopwatch.svg",
+      "usage": "Timer Ujian Capsule"
+    },
+    {
+      "id": "icon-wifi",
+      "name": "wifi",
+      "category": "Security & Exam",
+      "faClass": "fas fa-wifi",
+      "svgFile": "ui-icons/system/wifi.svg",
+      "usage": "Offline Banner & Network Status"
+    },
+    {
+      "id": "icon-play",
+      "name": "play",
+      "category": "Media & Exam",
+      "faClass": "fas fa-play",
+      "svgFile": "ui-icons/system/play.svg",
+      "usage": "Audio/Video Play Button, Status Sesi Aktif"
+    },
+    {
+      "id": "icon-pause",
+      "name": "pause",
+      "category": "Media & Exam",
+      "faClass": "fas fa-pause",
+      "svgFile": "ui-icons/system/pause.svg",
+      "usage": "Audio/Video Pause Button"
+    },
+    {
+      "id": "icon-trophy",
+      "name": "trophy",
+      "category": "Gamification & AI",
+      "faClass": "fas fa-trophy",
+      "svgFile": "ui-icons/system/trophy.svg",
+      "usage": "Papan Ranking Heading"
+    },
+    {
+      "id": "icon-crown",
+      "name": "crown",
+      "category": "Gamification & AI",
+      "faClass": "fas fa-crown",
+      "svgFile": "ui-icons/system/crown.svg",
+      "usage": "Juara 1 Podium Crown (crownFloat)"
+    },
+    {
+      "id": "icon-sparkles",
+      "name": "sparkles",
+      "category": "Gamification & AI",
+      "faClass": "fas fa-wand-magic-sparkles",
+      "svgFile": "ui-icons/system/sparkles.svg",
+      "usage": "ExamON AI Creator / Smart Generator"
+    },
+    {
+      "id": "icon-bug",
+      "name": "bug",
+      "category": "Utilities",
+      "faClass": "fas fa-bug",
+      "svgFile": "ui-icons/system/bug.svg",
+      "usage": "Floating Bug Report FAB & Modal Header"
+    },
+    {
+      "id": "icon-file-document",
+      "name": "file-document",
+      "category": "Documents",
+      "faClass": "fas fa-file-word",
+      "svgFile": "ui-icons/system/file-document.svg",
+      "usage": "Cetak Word / Ekspor PDF / Excel"
+    }
+  ],
+  "ornamentIcons": [
+    {
+      "name": "star-4point",
+      "file": "ui-icons/ornaments/star-4point.svg"
+    },
+    {
+      "name": "star-5point",
+      "file": "ui-icons/ornaments/star-5point.svg"
+    },
+    {
+      "name": "star-hadith",
+      "file": "ui-icons/ornaments/star-hadith.svg"
+    },
+    {
+      "name": "islamic-octagram-pattern",
+      "file": "ui-icons/ornaments/islamic-octagram-pattern.svg"
+    },
+    {
+      "name": "logo-layers-fallback",
+      "file": "ui-icons/ornaments/logo-layers-fallback.svg"
+    },
+    {
+      "name": "shield-security",
+      "file": "ui-icons/ornaments/shield-security.svg"
+    },
+    {
+      "name": "gallery-photo",
+      "file": "ui-icons/ornaments/gallery-photo.svg"
+    },
+    {
+      "name": "chevron-back",
+      "file": "ui-icons/ornaments/chevron-back.svg"
+    },
+    {
+      "name": "arrow-right-cta",
+      "file": "ui-icons/ornaments/arrow-right-cta.svg"
+    },
+    {
+      "name": "select-chevron",
+      "file": "ui-icons/ornaments/select-chevron.svg"
+    },
+    {
+      "name": "text-dir-ltr",
+      "file": "ui-icons/ornaments/text-dir-ltr.svg"
+    },
+    {
+      "name": "text-dir-rtl",
+      "file": "ui-icons/ornaments/text-dir-rtl.svg"
+    },
+    {
+      "name": "warning-triangle",
+      "file": "ui-icons/ornaments/warning-triangle.svg"
+    },
+    {
+      "name": "whatsapp-brand",
+      "file": "ui-icons/ornaments/whatsapp-brand.svg"
+    }
+  ]
+}

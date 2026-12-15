@@ -1,0 +1,923 @@
+{
+  "name": "ExamON Grid Menu Icons Registry",
+  "version": "2.0.291",
+  "source": "web ExamON",
+  "tileDimensions": {
+    "webpNativePx": 160,
+    "webpDisplayPx": 58,
+    "fallbackBoxPx": 52,
+    "borderRadiusPx": 16,
+    "cardBorderRadiusPx": 20,
+    "cardPaddingPx": "12px 6px 10px",
+    "gridColumnsMobile": 4,
+    "gridColumnsDesktopDockAdmin": 3,
+    "gridColumnsDesktopDockStudent": 2,
+    "gridGapMobilePx": "12px 10px",
+    "gridGapTabletPx": "16px 14px"
+  },
+  "counts": {
+    "total": 26,
+    "adminPrimary": 19,
+    "studentPrimary": 4,
+    "adminSecondary": 3
+  },
+  "items": [
+    {
+      "order": 1,
+      "slug": "jadwal-ujian",
+      "tabKey": "dash-exams",
+      "label": "Jadwal Ujian",
+      "shortLabel": "Jadwal Ujian",
+      "portal": "admin",
+      "group": "Ujian Online",
+      "roles": [
+        "Admin",
+        "Guru"
+      ],
+      "placements": {
+        "mobileHomeGrid": true,
+        "desktopMasterDock": true,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/jadwal-ujian.webp",
+        "svgTile": "menu-icons/svg-tiles/jadwal-ujian.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/jadwal-ujian.svg",
+        "faClass": "fas fa-clock"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-emerald",
+        "gradientFrom": "#059669",
+        "gradientTo": "#047857",
+        "angleDeg": 145,
+        "iconColor": "#fef08a",
+        "shadow": "rgba(5, 150, 105, 0.38)",
+        "accentHex": "#059669"
+      },
+      "visualSpec3D": "Jam beker 3D biru-kuning dengan kalender warna-warni di kanan bawah"
+    },
+    {
+      "order": 2,
+      "slug": "bank-soal",
+      "tabKey": "dash-questions",
+      "label": "Bank Soal",
+      "shortLabel": "Bank Soal",
+      "portal": "admin",
+      "group": "Ujian Online",
+      "roles": [
+        "Admin",
+        "Guru"
+      ],
+      "placements": {
+        "mobileHomeGrid": true,
+        "desktopMasterDock": true,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/bank-soal.webp",
+        "svgTile": "menu-icons/svg-tiles/bank-soal.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/bank-soal.svg",
+        "faClass": "fas fa-book-open"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-teal",
+        "gradientFrom": "#0d9488",
+        "gradientTo": "#0f766e",
+        "angleDeg": 145,
+        "iconColor": "#fef08a",
+        "shadow": "rgba(13, 148, 136, 0.38)",
+        "accentHex": "#0d9488"
+      },
+      "visualSpec3D": "Tumpukan buku 3D hijau berdiri bertanda tanya putih di atas buku biru"
+    },
+    {
+      "order": 3,
+      "slug": "manajemen-ruang",
+      "tabKey": "dash-ruang",
+      "label": "Manajemen Ruang",
+      "shortLabel": "Manajemen Ruang",
+      "portal": "admin",
+      "group": "Ujian Online",
+      "roles": [
+        "Admin"
+      ],
+      "placements": {
+        "mobileHomeGrid": true,
+        "desktopMasterDock": true,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": true,
+      "assets": {
+        "webp3D": "menu-icons/webp/manajemen-ruang.webp",
+        "svgTile": "menu-icons/svg-tiles/manajemen-ruang.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/manajemen-ruang.svg",
+        "faClass": "fas fa-door-open"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-indigo",
+        "gradientFrom": "#4f46e5",
+        "gradientTo": "#4338ca",
+        "angleDeg": 145,
+        "iconColor": "#fef08a",
+        "shadow": "rgba(79, 70, 229, 0.38)",
+        "accentHex": "#4f46e5"
+      },
+      "visualSpec3D": "Pintu lengkung indigo-ungu terbuka bercahaya dengan dua set meja-kursi kelas teal & bintang emas"
+    },
+    {
+      "order": 4,
+      "slug": "absensi-ujian",
+      "tabKey": "dash-absensi",
+      "label": "Absensi Ujian",
+      "shortLabel": "Absensi Ujian",
+      "portal": "admin",
+      "group": "Ujian Online",
+      "roles": [
+        "Admin",
+        "Guru"
+      ],
+      "placements": {
+        "mobileHomeGrid": true,
+        "desktopMasterDock": true,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/absensi-ujian.webp",
+        "svgTile": "menu-icons/svg-tiles/absensi-ujian.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/absensi-ujian.svg",
+        "faClass": "fas fa-id-badge"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-orange",
+        "gradientFrom": "#ea580c",
+        "gradientTo": "#c2410c",
+        "angleDeg": 145,
+        "iconColor": "#fef9c3",
+        "shadow": "rgba(234, 88, 12, 0.38)",
+        "accentHex": "#ea580c"
+      },
+      "visualSpec3D": "Clipboard biru-emas berisi pilihan A/centang hijau/C/D, badge centang hijau & avatar profil biru-oranye"
+    },
+    {
+      "order": 5,
+      "slug": "ruang-pengawas",
+      "tabKey": "dash-pengawas",
+      "label": "Ruang Pengawas",
+      "shortLabel": "Ruang Pengawas",
+      "portal": "admin",
+      "group": "Ujian Online",
+      "roles": [
+        "Admin",
+        "Guru"
+      ],
+      "placements": {
+        "mobileHomeGrid": true,
+        "desktopMasterDock": true,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/ruang-pengawas.webp",
+        "svgTile": "menu-icons/svg-tiles/ruang-pengawas.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/ruang-pengawas.svg",
+        "faClass": "fas fa-shield-alt"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-purple",
+        "gradientFrom": "#9333ea",
+        "gradientTo": "#7e22ce",
+        "angleDeg": 145,
+        "iconColor": "#fef08a",
+        "shadow": "rgba(147, 51, 234, 0.38)",
+        "accentHex": "#6366f1"
+      },
+      "visualSpec3D": "Monitor navy menampilkan avatar pengawas berkacamata & dasi dengan perisai proteksi ungu-emas"
+    },
+    {
+      "order": 6,
+      "slug": "administrasi-ujian",
+      "tabKey": "dash-administrasi",
+      "label": "Administrasi Ujian",
+      "shortLabel": "Administrasi Ujian",
+      "portal": "admin",
+      "group": "Ujian Online",
+      "roles": [
+        "Admin",
+        "Guru"
+      ],
+      "placements": {
+        "mobileHomeGrid": true,
+        "desktopMasterDock": true,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/administrasi-ujian.webp",
+        "svgTile": "menu-icons/svg-tiles/administrasi-ujian.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/administrasi-ujian.svg",
+        "faClass": "fas fa-clipboard-list"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-indigo",
+        "gradientFrom": "#4f46e5",
+        "gradientTo": "#4338ca",
+        "angleDeg": 145,
+        "iconColor": "#fef08a",
+        "shadow": "rgba(79, 70, 229, 0.38)",
+        "accentHex": "#4f46e5"
+      },
+      "visualSpec3D": "Kotak arsip kuning-oranye berisi dokumen putih & folder biru dijepit klip kertas metalik"
+    },
+    {
+      "order": 7,
+      "slug": "hasil-nilai",
+      "tabKey": "dash-results",
+      "label": "Hasil & Nilai",
+      "shortLabel": "Hasil & Nilai",
+      "portal": "admin",
+      "group": "Penilaian",
+      "roles": [
+        "Admin",
+        "Guru"
+      ],
+      "placements": {
+        "mobileHomeGrid": true,
+        "desktopMasterDock": true,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/hasil-nilai.webp",
+        "svgTile": "menu-icons/svg-tiles/hasil-nilai.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/hasil-nilai.svg",
+        "faClass": "fas fa-award"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-purple",
+        "gradientFrom": "#9333ea",
+        "gradientTo": "#7e22ce",
+        "angleDeg": 145,
+        "iconColor": "#fef08a",
+        "shadow": "rgba(147, 51, 234, 0.38)",
+        "accentHex": "#9333ea"
+      },
+      "visualSpec3D": "Piala juara 3D emas bertumpuan ungu di depan dua kartu lembar nilai ungu dan kuning berkilau"
+    },
+    {
+      "order": 8,
+      "slug": "statistik-nilai",
+      "tabKey": "dash-statistik",
+      "label": "Statistik Nilai",
+      "shortLabel": "Statistik Nilai",
+      "portal": "admin",
+      "group": "Penilaian",
+      "roles": [
+        "Admin",
+        "Guru"
+      ],
+      "placements": {
+        "mobileHomeGrid": true,
+        "desktopMasterDock": true,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/statistik-nilai.webp",
+        "svgTile": "menu-icons/svg-tiles/statistik-nilai.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/statistik-nilai.svg",
+        "faClass": "fas fa-chart-line"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-blue",
+        "gradientFrom": "#2563eb",
+        "gradientTo": "#1d4ed8",
+        "angleDeg": 145,
+        "iconColor": "#fef08a",
+        "shadow": "rgba(37, 99, 235, 0.38)",
+        "accentHex": "#2563eb"
+      },
+      "visualSpec3D": "Grafik batang 3D warna-warni (pink, oranye, kuning, hijau) di atas alas biru dengan garis panah naik biru"
+    },
+    {
+      "order": 9,
+      "slug": "nilai-praktek",
+      "tabKey": "dash-praktek",
+      "label": "Nilai Praktek",
+      "shortLabel": "Nilai Praktek",
+      "portal": "admin",
+      "group": "Penilaian",
+      "roles": [
+        "Admin",
+        "Guru"
+      ],
+      "placements": {
+        "mobileHomeGrid": true,
+        "desktopMasterDock": true,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/nilai-praktek.webp",
+        "svgTile": "menu-icons/svg-tiles/nilai-praktek.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/nilai-praktek.svg",
+        "faClass": "fas fa-flask"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-red",
+        "gradientFrom": "#e11d48",
+        "gradientTo": "#be123c",
+        "angleDeg": 145,
+        "iconColor": "#fef08a",
+        "shadow": "rgba(225, 29, 72, 0.38)",
+        "accentHex": "#e11d48"
+      },
+      "visualSpec3D": "Labu Erlenmeyer 3D berisi cairan magenta berbuih di samping penggaris skala periwinkle"
+    },
+    {
+      "order": 10,
+      "slug": "e-raport",
+      "tabKey": "dash-eraport",
+      "label": "E-Raport",
+      "shortLabel": "E-Raport",
+      "portal": "admin",
+      "group": "Penilaian",
+      "roles": [
+        "Admin"
+      ],
+      "placements": {
+        "mobileHomeGrid": true,
+        "desktopMasterDock": true,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/e-raport.webp",
+        "svgTile": "menu-icons/svg-tiles/e-raport.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/e-raport.svg",
+        "faClass": "fas fa-certificate"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-sky",
+        "gradientFrom": "#0284c7",
+        "gradientTo": "#0369a1",
+        "angleDeg": 145,
+        "iconColor": "#fef08a",
+        "shadow": "rgba(2, 132, 199, 0.38)",
+        "accentHex": "#0284c7"
+      },
+      "visualSpec3D": "Buku raport 3D biru cerah berpita pembatas merah dengan bintang emas besar di sampul & kilau sudut atas"
+    },
+    {
+      "order": 11,
+      "slug": "data-master",
+      "tabKey": "dash-master-data",
+      "label": "Data Master",
+      "shortLabel": "Data Master",
+      "portal": "admin",
+      "group": "Pengaturan",
+      "roles": [
+        "Admin"
+      ],
+      "placements": {
+        "mobileHomeGrid": true,
+        "desktopMasterDock": true,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/data-master.webp",
+        "svgTile": "menu-icons/svg-tiles/data-master.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/data-master.svg",
+        "faClass": "fas fa-school"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-brown",
+        "gradientFrom": "#9a3412",
+        "gradientTo": "#7c2d12",
+        "angleDeg": 145,
+        "iconColor": "#fed7aa",
+        "shadow": "rgba(154, 52, 18, 0.38)",
+        "accentHex": "#d97706"
+      },
+      "visualSpec3D": "Gedung sekolah 3D krem-terakota berbendera oranye & jam dinding, didampingi tumpukan dokumen biru"
+    },
+    {
+      "order": 12,
+      "slug": "manajemen-user",
+      "tabKey": "dash-users",
+      "label": "Manajemen User",
+      "shortLabel": "Manajemen User",
+      "portal": "admin",
+      "group": "Pengaturan",
+      "roles": [
+        "Admin"
+      ],
+      "placements": {
+        "mobileHomeGrid": true,
+        "desktopMasterDock": true,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/manajemen-user.webp",
+        "svgTile": "menu-icons/svg-tiles/manajemen-user.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/manajemen-user.svg",
+        "faClass": "fas fa-user-graduate"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-indigo",
+        "gradientFrom": "#4f46e5",
+        "gradientTo": "#4338ca",
+        "angleDeg": 145,
+        "iconColor": "#fef08a",
+        "shadow": "rgba(79, 70, 229, 0.38)",
+        "accentHex": "#4f46e5"
+      },
+      "visualSpec3D": "Dua avatar 3D (guru berkacamata berdasi emas & siswa berbaju biru) dengan roda gigi ungu-biru"
+    },
+    {
+      "order": 13,
+      "slug": "konfigurasi",
+      "tabKey": "dash-config",
+      "label": "Konfigurasi Sistem",
+      "shortLabel": "Konfigurasi",
+      "portal": "admin",
+      "group": "Pengaturan",
+      "roles": [
+        "Admin"
+      ],
+      "placements": {
+        "mobileHomeGrid": true,
+        "desktopMasterDock": true,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/konfigurasi.webp",
+        "svgTile": "menu-icons/svg-tiles/konfigurasi.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/konfigurasi.svg",
+        "faClass": "fas fa-sliders-h"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-slate",
+        "gradientFrom": "#475569",
+        "gradientTo": "#334155",
+        "angleDeg": 145,
+        "iconColor": "#fef08a",
+        "shadow": "rgba(71, 85, 105, 0.38)",
+        "accentHex": "#475569"
+      },
+      "visualSpec3D": "Panel squircle indigo berisi 3 slider warna (hijau, kuning, pink) dengan 2 roda gigi oranye & emerald"
+    },
+    {
+      "order": 14,
+      "slug": "database-tools",
+      "tabKey": "dash-db-tools",
+      "label": "Database Tools",
+      "shortLabel": "Database Tools",
+      "portal": "admin",
+      "group": "Pengaturan",
+      "roles": [
+        "Admin"
+      ],
+      "placements": {
+        "mobileHomeGrid": true,
+        "desktopMasterDock": true,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/database-tools.webp",
+        "svgTile": "menu-icons/svg-tiles/database-tools.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/database-tools.svg",
+        "faClass": "fas fa-server"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-cyan",
+        "gradientFrom": "#0891b2",
+        "gradientTo": "#0e7490",
+        "angleDeg": 145,
+        "iconColor": "#fef08a",
+        "shadow": "rgba(8, 145, 178, 0.38)",
+        "accentHex": "#0891b2"
+      },
+      "visualSpec3D": "Dua silinder database 3D (biru-cyan & hijau-teal) saling terhubung kabel pipa navy di bawah"
+    },
+    {
+      "order": 15,
+      "slug": "database-cluster",
+      "tabKey": "dash-db-clusters",
+      "label": "Database Cluster",
+      "shortLabel": "Database Cluster",
+      "portal": "admin",
+      "group": "Pengaturan",
+      "roles": [
+        "Admin"
+      ],
+      "placements": {
+        "mobileHomeGrid": true,
+        "desktopMasterDock": true,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/database-cluster.webp",
+        "svgTile": "menu-icons/svg-tiles/database-cluster.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/database-cluster.svg",
+        "faClass": "fas fa-network-wired"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-purple",
+        "gradientFrom": "#9333ea",
+        "gradientTo": "#7e22ce",
+        "angleDeg": 145,
+        "iconColor": "#fef08a",
+        "shadow": "rgba(147, 51, 234, 0.38)",
+        "accentHex": "#7c3aed"
+      },
+      "visualSpec3D": "Rack server pusat 3-lapis navy ber-LED warna terhubung ke 6 node cluster ungu di sekeliling"
+    },
+    {
+      "order": 16,
+      "slug": "asisten-ai",
+      "tabKey": "dash-assistant",
+      "label": "Asisten ExamON AI",
+      "shortLabel": "Asisten AI",
+      "portal": "admin",
+      "group": "AI & Utilitas",
+      "roles": [
+        "Admin"
+      ],
+      "placements": {
+        "mobileHomeGrid": true,
+        "desktopMasterDock": true,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/asisten-ai.webp",
+        "svgTile": "menu-icons/svg-tiles/asisten-ai.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/asisten-ai.svg",
+        "faClass": "fas fa-robot"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-purple",
+        "gradientFrom": "#9333ea",
+        "gradientTo": "#7e22ce",
+        "angleDeg": 145,
+        "iconColor": "#fef08a",
+        "shadow": "rgba(147, 51, 234, 0.38)",
+        "accentHex": "#7c3aed"
+      },
+      "visualSpec3D": "Robot maskot 3D ungu glossy bermata cyan bersinar, antena bola emas & dua bintang kilau emas"
+    },
+    {
+      "order": 17,
+      "slug": "qr-database",
+      "tabKey": "dash-qr-connection",
+      "label": "QR Database Siswa",
+      "shortLabel": "QR Database",
+      "portal": "admin",
+      "group": "Koneksi & Akun",
+      "roles": [
+        "Admin",
+        "Guru"
+      ],
+      "placements": {
+        "mobileHomeGrid": true,
+        "desktopMasterDock": true,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/qr-database.webp",
+        "svgTile": "menu-icons/svg-tiles/qr-database.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/qr-database.svg",
+        "faClass": "fas fa-qrcode"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-amber",
+        "gradientFrom": "#d97706",
+        "gradientTo": "#b45309",
+        "angleDeg": 145,
+        "iconColor": "#fefce8",
+        "shadow": "rgba(217, 119, 6, 0.38)",
+        "accentHex": "#d97706"
+      },
+      "visualSpec3D": "Kartu QR Code 3D navy dalam bingkai sudut biru terang dengan ikon profil siswa biru-oranye di tengah"
+    },
+    {
+      "order": 18,
+      "slug": "web-browser",
+      "tabKey": "dash-browser",
+      "label": "Web Browser",
+      "shortLabel": "Web Browser",
+      "portal": "admin",
+      "group": "Koneksi & Akun",
+      "roles": [
+        "Admin",
+        "Guru"
+      ],
+      "placements": {
+        "mobileHomeGrid": false,
+        "desktopMasterDock": true,
+        "mobileBottomNav": true
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/web-browser.webp",
+        "svgTile": "menu-icons/svg-tiles/web-browser.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/web-browser.svg",
+        "faClass": "fas fa-globe"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-orange",
+        "gradientFrom": "#ea580c",
+        "gradientTo": "#c2410c",
+        "angleDeg": 145,
+        "iconColor": "#fef9c3",
+        "shadow": "rgba(234, 88, 12, 0.38)",
+        "accentHex": "#b45309"
+      },
+      "visualSpec3D": "Bola dunia (globe) 3D oranye-amber hangat dengan relief benua timbul warna persik lembut"
+    },
+    {
+      "order": 19,
+      "slug": "profil-saya",
+      "tabKey": "dash-profil",
+      "label": "Profil Saya",
+      "shortLabel": "Profil Saya",
+      "portal": "admin",
+      "group": "Koneksi & Akun",
+      "roles": [
+        "Admin",
+        "Guru"
+      ],
+      "placements": {
+        "mobileHomeGrid": false,
+        "desktopMasterDock": true,
+        "mobileBottomNav": true
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/profil-saya.webp",
+        "svgTile": "menu-icons/svg-tiles/profil-saya.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/profil-saya.svg",
+        "faClass": "fas fa-user-circle"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-emerald",
+        "gradientFrom": "#059669",
+        "gradientTo": "#047857",
+        "angleDeg": 145,
+        "iconColor": "#fef08a",
+        "shadow": "rgba(5, 150, 105, 0.38)",
+        "accentHex": "#059669"
+      },
+      "visualSpec3D": "Kartu identitas (ID Card) 3D putih berkepala emas & klip biru di atas lingkaran latar hijau emerald"
+    },
+    {
+      "order": 20,
+      "slug": "siswa-ruang-ujian",
+      "tabKey": "ruang",
+      "label": "Ruang Ujian",
+      "shortLabel": "Ruang Ujian",
+      "portal": "student",
+      "group": "Menu Utama Siswa",
+      "roles": [
+        "Siswa"
+      ],
+      "placements": {
+        "mobileHomeGrid": true,
+        "desktopMasterDock": true,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/siswa-ruang-ujian.webp",
+        "svgTile": "menu-icons/svg-tiles/siswa-ruang-ujian.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/siswa-ruang-ujian.svg",
+        "faClass": "fas fa-laptop-code"
+      },
+      "fallbackStyle": {
+        "className": "student-grad-indigo",
+        "gradientFrom": "#4f46e5",
+        "gradientTo": "#3730a3",
+        "angleDeg": 135,
+        "iconColor": "#ffffff",
+        "shadow": "rgba(79, 70, 229, 0.35)",
+        "accentHex": "#4f46e5"
+      },
+      "visualSpec3D": "Laptop 3D indigo-ungu dengan kertas soal bertuliskan UJIAN keluar dari layar, simbol </>, centang & kilau emas"
+    },
+    {
+      "order": 21,
+      "slug": "siswa-jadwal-ujian",
+      "tabKey": "jadwal",
+      "label": "Jadwal Ujian",
+      "shortLabel": "Jadwal Ujian",
+      "portal": "student",
+      "group": "Menu Utama Siswa",
+      "roles": [
+        "Siswa"
+      ],
+      "placements": {
+        "mobileHomeGrid": true,
+        "desktopMasterDock": true,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/siswa-jadwal-ujian.webp",
+        "svgTile": "menu-icons/svg-tiles/siswa-jadwal-ujian.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/siswa-jadwal-ujian.svg",
+        "faClass": "fas fa-calendar-alt"
+      },
+      "fallbackStyle": {
+        "className": "student-grad-emerald",
+        "gradientFrom": "#059669",
+        "gradientTo": "#047857",
+        "angleDeg": 135,
+        "iconColor": "#ffffff",
+        "shadow": "rgba(5, 150, 105, 0.35)",
+        "accentHex": "#059669"
+      },
+      "visualSpec3D": "Kalender 3D hijau tua dengan kotak tanggal hijau muda, badge centang hijau & jam beker kuning di kiri bawah"
+    },
+    {
+      "order": 22,
+      "slug": "siswa-riwayat",
+      "tabKey": "riwayat",
+      "label": "Riwayat Ujian",
+      "shortLabel": "Riwayat",
+      "portal": "student",
+      "group": "Menu Utama Siswa",
+      "roles": [
+        "Siswa"
+      ],
+      "placements": {
+        "mobileHomeGrid": true,
+        "desktopMasterDock": true,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/siswa-riwayat.webp",
+        "svgTile": "menu-icons/svg-tiles/siswa-riwayat.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/siswa-riwayat.svg",
+        "faClass": "fas fa-history"
+      },
+      "fallbackStyle": {
+        "className": "student-grad-amber",
+        "gradientFrom": "#d97706",
+        "gradientTo": "#b45309",
+        "angleDeg": 135,
+        "iconColor": "#ffffff",
+        "shadow": "rgba(217, 119, 6, 0.35)",
+        "accentHex": "#d97706"
+      },
+      "visualSpec3D": "Stopwatch 3D oranye-cokelat hangat dengan panah putar balik riwayat & lembar catatan di belakangnya"
+    },
+    {
+      "order": 23,
+      "slug": "siswa-tata-tertib",
+      "tabKey": "tatib",
+      "label": "Tata Tertib",
+      "shortLabel": "Tata Tertib",
+      "portal": "student",
+      "group": "Menu Utama Siswa",
+      "roles": [
+        "Siswa"
+      ],
+      "placements": {
+        "mobileHomeGrid": true,
+        "desktopMasterDock": true,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": "menu-icons/webp/siswa-tata-tertib.webp",
+        "svgTile": "menu-icons/svg-tiles/siswa-tata-tertib.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/siswa-tata-tertib.svg",
+        "faClass": "fas fa-shield-alt"
+      },
+      "fallbackStyle": {
+        "className": "student-grad-violet",
+        "gradientFrom": "#7c3aed",
+        "gradientTo": "#6d28d9",
+        "angleDeg": 135,
+        "iconColor": "#ffffff",
+        "shadow": "rgba(124, 58, 237, 0.35)",
+        "accentHex": "#7c3aed"
+      },
+      "visualSpec3D": "Perisai 3D ungu berdaftar aturan centang emas di tengah & palu sidang ungu di kanan bawah"
+    },
+    {
+      "order": 24,
+      "slug": "jurnal-guru",
+      "tabKey": "dash-jurnal",
+      "label": "Jurnal Guru",
+      "shortLabel": "Jurnal Guru",
+      "portal": "admin",
+      "group": "Sekunder / Opsional",
+      "roles": [
+        "Admin",
+        "Guru"
+      ],
+      "placements": {
+        "mobileHomeGrid": false,
+        "desktopMasterDock": false,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": null,
+        "svgTile": "menu-icons/svg-tiles/jurnal-guru.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/jurnal-guru.svg",
+        "faClass": "fas fa-book-reader"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-cyan",
+        "gradientFrom": "#0891b2",
+        "gradientTo": "#0e7490",
+        "angleDeg": 145,
+        "iconColor": "#fef08a",
+        "shadow": "rgba(8, 145, 178, 0.38)",
+        "accentHex": "#0891b2"
+      },
+      "visualSpec3D": "Gunakan fallback squircle cyan (atau buat ikon 3D buku catatan mengajar teal-cyan + pena)"
+    },
+    {
+      "order": 25,
+      "slug": "penilaian-tugas",
+      "tabKey": "dash-tugas",
+      "label": "Penilaian Tugas",
+      "shortLabel": "Penilaian Tugas",
+      "portal": "admin",
+      "group": "Sekunder / Opsional",
+      "roles": [
+        "Admin",
+        "Guru"
+      ],
+      "placements": {
+        "mobileHomeGrid": false,
+        "desktopMasterDock": false,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": null,
+        "svgTile": "menu-icons/svg-tiles/penilaian-tugas.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/penilaian-tugas.svg",
+        "faClass": "fas fa-tasks"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-purple",
+        "gradientFrom": "#9333ea",
+        "gradientTo": "#7e22ce",
+        "angleDeg": 145,
+        "iconColor": "#fef08a",
+        "shadow": "rgba(147, 51, 234, 0.38)",
+        "accentHex": "#9333ea"
+      },
+      "visualSpec3D": "Gunakan fallback squircle ungu (atau buat ikon 3D checklist tugas ungu + tanda centang emas)"
+    },
+    {
+      "order": 26,
+      "slug": "kode-lisensi",
+      "tabKey": "dash-license",
+      "label": "Kode Lisensi",
+      "shortLabel": "Kode Lisensi",
+      "portal": "admin",
+      "group": "Sekunder / Opsional",
+      "roles": [
+        "Admin"
+      ],
+      "placements": {
+        "mobileHomeGrid": false,
+        "desktopMasterDock": false,
+        "mobileBottomNav": false
+      },
+      "hasLockBadge": false,
+      "assets": {
+        "webp3D": null,
+        "svgTile": "menu-icons/svg-tiles/kode-lisensi.svg",
+        "svgGlyph": "menu-icons/svg-glyphs/kode-lisensi.svg",
+        "faClass": "fas fa-key"
+      },
+      "fallbackStyle": {
+        "className": "icon-grad-amber",
+        "gradientFrom": "#d97706",
+        "gradientTo": "#b45309",
+        "angleDeg": 145,
+        "iconColor": "#fefce8",
+        "shadow": "rgba(217, 119, 6, 0.38)",
+        "accentHex": "#d97706"
+      },
+      "visualSpec3D": "Gunakan fallback squircle amber (atau buat ikon 3D kunci emas berkilau + segel sertifikat)"
+    }
+  ]
+}

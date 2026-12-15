@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ExamON Design System — Live Asset & Component Catalog</title>
+  <link rel="stylesheet" href="../tokens/tokens.css">
+  <link rel="stylesheet" href="./examon-components.css">
+  <style>
+    body { padding-bottom: 120px; }
+    .ds-wrap { max-width: 1120px; margin: 0 auto; padding: 24px 16px; }
+    .ds-hero {
+      background: var(--ex-grad-onboarding-hdr);
+      color: #fff;
+      border-radius: 24px;
+      padding: 28px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      box-shadow: 0 18px 40px -12px rgba(30, 27, 75, 0.35);
+      margin-bottom: 28px;
+    }
+    .ds-hero-left { display: flex; align-items: center; gap: 18px; }
+    .ds-hero-logo { width: 72px; height: 72px; object-fit: contain; filter: var(--ex-filter-logo-dark-bg); }
+    .ds-sec { margin-bottom: 34px; }
+    .ds-sec-head {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--ex-slate-200);
+    }
+    .ds-sec-title { margin: 0; font-family: var(--ex-font-heading); font-size: 18px; font-weight: 800; color: var(--ex-slate-800); }
+    .ds-pill-bar { display: flex; gap: 6px; flex-wrap: wrap; }
+    .ds-pill {
+      padding: 7px 14px; border-radius: 999px; border: 1px solid var(--ex-slate-200);
+      background: #fff; color: var(--ex-slate-600); font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .ds-pill.active { background: var(--ex-indigo-600); color: #fff; border-color: var(--ex-indigo-600); }
+    .ds-swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(145px, 1fr)); gap: 10px; }
+    .ds-swatch { background: #fff; border: 1px solid var(--ex-slate-200); border-radius: 14px; overflow: hidden; }
+    .ds-swatch-color { height: 54px; }
+    .ds-swatch-meta { padding: 8px 10px; font-size: 11px; }
+    .ds-swatch-meta strong { display: block; color: var(--ex-slate-800); }
+    .ds-swatch-meta code { color: var(--ex-slate-500); font-family: var(--ex-font-mono); font-size: 10.5px; }
+    .ds-phone-frame {
+      max-width: 440px; margin: 0 auto; background: #fff; border: 1px solid var(--ex-slate-200);
+      border-radius: 28px; padding: 18px; box-shadow: var(--ex-shadow-modal);
+    }
+    .ds-icon-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 10px; }
+    .ds-icon-card {
+      background: #fff; border: 1px solid var(--ex-slate-200); border-radius: 14px; padding: 12px 8px;
+      display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center;
+    }
+    .ds-icon-card img { width: 24px; height: 24px; }
+    .ds-icon-card span { font-size: 10.5px; font-weight: 700; color: var(--ex-slate-700); word-break: break-word; }
+    .ds-icon-card code { font-size: 9.5px; color: var(--ex-slate-400); }
+    .ds-two-col { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    @media (min-width: 900px) { .ds-two-col { grid-template-columns: 1fr 1fr; } }
+    .ds-badge {
+      display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px;
+      font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em;
+    }
+  </style>
+</head>
+<body class="ex-app">
+  <div class="ds-wrap">
+    <header class="ds-hero">
+      <div class="ds-hero-left">
+        <img src="../brand/logo.png" alt="ExamON Logo" class="ds-hero-logo">
+        <div>
+          <span class="ds-badge" style="background:rgba(251,191,36,.18);color:#fde68a;border:1px solid rgba(251,191,36,.4);">Design System v2.0.291</span>
+          <h1 style="margin:6px 0 4px;font-family:var(--ex-font-brand);font-size:28px;font-weight:800;">Exam<span style="color:#fbbf24;">On</span> Asset &amp; UI Catalog</h1>
+          <p style="margin:0;font-size:13px;color:rgba(255,255,255,.82);">26 Grid Menu Assets (23 WebP 3D + 26 SVG Squircle Tiles + 26 Glyphs) &bull; 52 System UI Icons &bull; 14 Custom Ornaments</p>
+        </div>
+      </div>
+      <div class="ds-pill-bar">
+        <button class="ds-pill active" id="mode-webp" onclick="setIconMode('webp')">3D Clay WebP</button>
+        <button class="ds-pill" id="mode-svg-tile" onclick="setIconMode('svg-tile')">Vector SVG Tiles</button>
+        <button class="ds-pill" id="mode-svg-glyph" onclick="setIconMode('svg-glyph')">Monochrome Glyphs</button>
+      </div>
+    </header>
+
+    <!-- 1. COLOR PALETTE -->
+    <section class="ds-sec">
+      <div class="ds-sec-head">
+        <h2 class="ds-sec-title">1. Color Tokens &amp; Signature Gradients</h2>
+      </div>
+      <div class="ds-swatches" id="swatch-grid"></div>
+    </section>
+
+    <!-- 2. GRID MENU LAUNCHER SHOWCASE -->
+    <section class="ds-sec">
+      <div class="ds-sec-head">
+        <h2 class="ds-sec-title">2. Grid Menu Launcher (Admin 19 &bull; Siswa 4 &bull; Sekunder 3)</h2>
+        <span style="font-size:12px;color:var(--ex-slate-500);font-weight:600;">Klik tombol mode di kanan atas untuk beralih antara 3D WebP, SVG Tile, atau Glyph</span>
+      </div>
+      <div class="ds-two-col">
+        <div class="ds-phone-frame">
+          <div class="ex-hero-admin" style="margin-bottom:16px;">
+            <div style="font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#dbeafe;">YAYASAN PENDIDIKAN ISLAM</div>
+            <div style="font-size:14px;font-weight:900;margin:2px 0 8px;">MTS BUSTANUL ULUM</div>
+            <div style="display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(255,255,255,.2);padding-top:10px;">
+              <div>
+                <div style="font-size:11px;color:#dbeafe;">Selamat Malam, <span class="ds-badge" style="background:rgba(255,255,255,.2);color:#fff;">Admin</span></div>
+                <div style="font-size:16px;font-weight:800;margin-top:2px;">Administrator Sekolah</div>
+                <div style="font-size:11px;font-family:var(--ex-font-mono);color:#bfdbfe;margin-top:2px;">NIP/ID: ADM-001</div>
+              </div>
+              <div style="width:52px;height:68px;border-radius:10px;background:rgba(255,255,255,.2);border:2px solid rgba(255,255,255,.85);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20px;">A</div>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
+            <strong style="font-size:14px;color:var(--ex-slate-800);">Menu Utama Admin &amp; Guru (19)</strong>
+            <span class="ds-badge" style="background:#ecfdf5;color:#047857;border:1px solid #a7f3d0;">4 Kolom</span>
+          </div>
+          <div class="ex-menu-grid" id="grid-admin"></div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:20px;">
+          <div class="ds-phone-frame" style="width:100%;">
+            <div class="ex-hero-student" style="margin-bottom:16px;">
+              <div style="display:flex;align-items:center;gap:14px;">
+                <div style="width:54px;height:72px;border-radius:10px;background:linear-gradient(135deg,#6366f1,#9333ea);border:2px solid rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:900;">S</div>
+                <div>
+                  <span class="ds-badge" style="background:rgba(255,255,255,.12);color:#c7d2fe;">Peserta Didik</span>
+                  <div style="font-size:17px;font-weight:800;margin-top:4px;">Ahmad Fauzan</div>
+                  <div style="font-size:12px;color:rgba(199,210,254,.85);">Kelas IX-A &bull; NISN: 0091234567</div>
+                </div>
+              </div>
+            </div>
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
+              <strong style="font-size:14px;color:var(--ex-slate-800);">Menu Utama Siswa (4)</strong>
+              <span class="ds-badge" style="background:#eef2ff;color:#4338ca;border:1px solid #c7d2fe;">4 Kolom</span>
+            </div>
+            <div class="ex-menu-grid" id="grid-student"></div>
+
+            <div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--ex-slate-100);">
+              <strong style="font-size:12px;color:var(--ex-slate-600);display:block;margin-bottom:10px;">Tab Sekunder / Opsional (3 Vector Fallback)</strong>
+              <div class="ex-menu-grid" style="grid-template-columns:repeat(3,1fr);" id="grid-secondary"></div>
+            </div>
+          </div>
+
+          <!-- KPI + Podium + Exam Controls Preview -->
+          <div class="ds-phone-frame" style="width:100%;">
+            <strong style="font-size:13px;color:var(--ex-slate-800);display:block;margin-bottom:10px;">Dashboard KPI Cards &amp; Olympic Podium</strong>
+            <div class="ex-kpi-grid" style="margin-bottom:16px;">
+              <div class="ex-kpi-card ex-kpi-card--blue"><div style="font-size:10px;font-weight:700;opacity:.85;">TOTAL JADWAL</div><div style="font-size:24px;font-weight:800;">18</div></div>
+              <div class="ex-kpi-card ex-kpi-card--emerald"><div style="font-size:10px;font-weight:700;opacity:.85;">MAPEL TERDAFTAR</div><div style="font-size:24px;font-weight:800;">12</div></div>
+              <div class="ex-kpi-card ex-kpi-card--purple"><div style="font-size:10px;font-weight:700;opacity:.85;">UJIAN HARI INI</div><div style="font-size:24px;font-weight:800;">4</div></div>
+              <div class="ex-kpi-card ex-kpi-card--orange"><div style="font-size:10px;font-weight:700;opacity:.85;">MODE AKSES</div><div style="font-size:18px;font-weight:800;">Admin</div></div>
+            </div>
+            <div class="ex-podium" style="margin-bottom:16px;">
+              <div class="ex-podium-card ex-podium-card--silver"><strong style="font-size:12px;">Juara 2</strong><span style="font-size:14px;font-weight:800;margin-top:4px;">94.5</span></div>
+              <div class="ex-podium-card ex-podium-card--gold"><strong style="font-size:12px;">Juara 1</strong><span style="font-size:16px;font-weight:900;margin-top:4px;">98.0</span></div>
+              <div class="ex-podium-card ex-podium-card--bronze"><strong style="font-size:12px;">Juara 3</strong><span style="font-size:14px;font-weight:800;margin-top:4px;">91.2</span></div>
+            </div>
+            <strong style="font-size:12px;color:var(--ex-slate-600);display:block;margin-bottom:8px;">Exam Answer Options &amp; Question Nav States</strong>
+            <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:12px;">
+              <div class="ex-option"><span style="width:20px;height:20px;border-radius:50%;border:2px solid #cbd5e1;"></span><span style="font-size:13px;font-weight:600;">A. Opsi Jawaban Default</span></div>
+              <div class="ex-option is-checked"><span style="width:20px;height:20px;border-radius:50%;border:6px solid #3b82f6;background:#fff;"></span><span style="font-size:13px;font-weight:700;color:#1d4ed8;">B. Opsi Jawaban Terpilih (.checked)</span></div>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button class="ex-nav-btn is-answered">1</button>
+              <button class="ex-nav-btn is-answered">2</button>
+              <button class="ex-nav-btn is-current">3</button>
+              <button class="ex-nav-btn">4</button>
+              <button class="ex-nav-btn">5</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SYSTEM UI ICONS -->
+    <section class="ds-sec">
+      <div class="ds-sec-head">
+        <h2 class="ds-sec-title">3. System UI Icons (52 Standalone SVGs + Sprite)</h2>
+      </div>
+      <div class="ds-icon-grid" id="system-icons-grid"></div>
+    </section>
+
+    <!-- 4. ORNAMENT SVGS -->
+    <section class="ds-sec">
+      <div class="ds-sec-head">
+        <h2 class="ds-sec-title">4. Custom Inline Ornaments (14 Extracted SVGs)</h2>
+      </div>
+      <div class="ds-icon-grid" id="ornament-icons-grid"></div>
+    </section>
+  </div>
+
+  <!-- FLOATING IOS BOTTOM NAV DEMO -->
+  <nav class="ex-bottom-nav" aria-label="Demo Floating iOS Bottom Navigation">
+    <button class="ex-bottom-nav-item is-active"><img src="../ui-icons/system/home.svg" width="18" height="18" alt=""><span>Beranda</span></button>
+    <button class="ex-bottom-nav-item"><img src="../ui-icons/system/globe.svg" width="18" height="18" alt=""><span>Browser</span></button>
+    <button class="ex-bottom-nav-item"><img src="../ui-icons/system/user-circle.svg" width="18" height="18" alt=""><span>Profil</span></button>
+    <button class="ex-bottom-nav-item ex-bottom-nav-item--danger"><img src="../ui-icons/system/sign-out.svg" width="18" height="18" alt=""><span>Keluar</span></button>
+  </nav>
+
+  <script>
+    const MANIFEST = {"name":"ExamON Grid Menu Icons Registry","version":"2.0.291","source":"web ExamON","tileDimensions":{"webpNativePx":160,"webpDisplayPx":58,"fallbackBoxPx":52,"borderRadiusPx":16,"cardBorderRadiusPx":20,"cardPaddingPx":"12px 6px 10px","gridColumnsMobile":4,"gridColumnsDesktopDockAdmin":3,"gridColumnsDesktopDockStudent":2,"gridGapMobilePx":"12px 10px","gridGapTabletPx":"16px 14px"},"counts":{"total":26,"adminPrimary":19,"studentPrimary":4,"adminSecondary":3},"items":[{"order":1,"slug":"jadwal-ujian","tabKey":"dash-exams","label":"Jadwal Ujian","shortLabel":"Jadwal Ujian","portal":"admin","group":"Ujian Online","roles":["Admin","Guru"],"placements":{"mobileHomeGrid":true,"desktopMasterDock":true,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/jadwal-ujian.webp","svgTile":"menu-icons/svg-tiles/jadwal-ujian.svg","svgGlyph":"menu-icons/svg-glyphs/jadwal-ujian.svg","faClass":"fas fa-clock"},"fallbackStyle":{"className":"icon-grad-emerald","gradientFrom":"#059669","gradientTo":"#047857","angleDeg":145,"iconColor":"#fef08a","shadow":"rgba(5, 150, 105, 0.38)","accentHex":"#059669"},"visualSpec3D":"Jam beker 3D biru-kuning dengan kalender warna-warni di kanan bawah"},{"order":2,"slug":"bank-soal","tabKey":"dash-questions","label":"Bank Soal","shortLabel":"Bank Soal","portal":"admin","group":"Ujian Online","roles":["Admin","Guru"],"placements":{"mobileHomeGrid":true,"desktopMasterDock":true,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/bank-soal.webp","svgTile":"menu-icons/svg-tiles/bank-soal.svg","svgGlyph":"menu-icons/svg-glyphs/bank-soal.svg","faClass":"fas fa-book-open"},"fallbackStyle":{"className":"icon-grad-teal","gradientFrom":"#0d9488","gradientTo":"#0f766e","angleDeg":145,"iconColor":"#fef08a","shadow":"rgba(13, 148, 136, 0.38)","accentHex":"#0d9488"},"visualSpec3D":"Tumpukan buku 3D hijau berdiri bertanda tanya putih di atas buku biru"},{"order":3,"slug":"manajemen-ruang","tabKey":"dash-ruang","label":"Manajemen Ruang","shortLabel":"Manajemen Ruang","portal":"admin","group":"Ujian Online","roles":["Admin"],"placements":{"mobileHomeGrid":true,"desktopMasterDock":true,"mobileBottomNav":false},"hasLockBadge":true,"assets":{"webp3D":"menu-icons/webp/manajemen-ruang.webp","svgTile":"menu-icons/svg-tiles/manajemen-ruang.svg","svgGlyph":"menu-icons/svg-glyphs/manajemen-ruang.svg","faClass":"fas fa-door-open"},"fallbackStyle":{"className":"icon-grad-indigo","gradientFrom":"#4f46e5","gradientTo":"#4338ca","angleDeg":145,"iconColor":"#fef08a","shadow":"rgba(79, 70, 229, 0.38)","accentHex":"#4f46e5"},"visualSpec3D":"Pintu lengkung indigo-ungu terbuka bercahaya dengan dua set meja-kursi kelas teal & bintang emas"},{"order":4,"slug":"absensi-ujian","tabKey":"dash-absensi","label":"Absensi Ujian","shortLabel":"Absensi Ujian","portal":"admin","group":"Ujian Online","roles":["Admin","Guru"],"placements":{"mobileHomeGrid":true,"desktopMasterDock":true,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/absensi-ujian.webp","svgTile":"menu-icons/svg-tiles/absensi-ujian.svg","svgGlyph":"menu-icons/svg-glyphs/absensi-ujian.svg","faClass":"fas fa-id-badge"},"fallbackStyle":{"className":"icon-grad-orange","gradientFrom":"#ea580c","gradientTo":"#c2410c","angleDeg":145,"iconColor":"#fef9c3","shadow":"rgba(234, 88, 12, 0.38)","accentHex":"#ea580c"},"visualSpec3D":"Clipboard biru-emas berisi pilihan A/centang hijau/C/D, badge centang hijau & avatar profil biru-oranye"},{"order":5,"slug":"ruang-pengawas","tabKey":"dash-pengawas","label":"Ruang Pengawas","shortLabel":"Ruang Pengawas","portal":"admin","group":"Ujian Online","roles":["Admin","Guru"],"placements":{"mobileHomeGrid":true,"desktopMasterDock":true,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/ruang-pengawas.webp","svgTile":"menu-icons/svg-tiles/ruang-pengawas.svg","svgGlyph":"menu-icons/svg-glyphs/ruang-pengawas.svg","faClass":"fas fa-shield-alt"},"fallbackStyle":{"className":"icon-grad-purple","gradientFrom":"#9333ea","gradientTo":"#7e22ce","angleDeg":145,"iconColor":"#fef08a","shadow":"rgba(147, 51, 234, 0.38)","accentHex":"#6366f1"},"visualSpec3D":"Monitor navy menampilkan avatar pengawas berkacamata & dasi dengan perisai proteksi ungu-emas"},{"order":6,"slug":"administrasi-ujian","tabKey":"dash-administrasi","label":"Administrasi Ujian","shortLabel":"Administrasi Ujian","portal":"admin","group":"Ujian Online","roles":["Admin","Guru"],"placements":{"mobileHomeGrid":true,"desktopMasterDock":true,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/administrasi-ujian.webp","svgTile":"menu-icons/svg-tiles/administrasi-ujian.svg","svgGlyph":"menu-icons/svg-glyphs/administrasi-ujian.svg","faClass":"fas fa-clipboard-list"},"fallbackStyle":{"className":"icon-grad-indigo","gradientFrom":"#4f46e5","gradientTo":"#4338ca","angleDeg":145,"iconColor":"#fef08a","shadow":"rgba(79, 70, 229, 0.38)","accentHex":"#4f46e5"},"visualSpec3D":"Kotak arsip kuning-oranye berisi dokumen putih & folder biru dijepit klip kertas metalik"},{"order":7,"slug":"hasil-nilai","tabKey":"dash-results","label":"Hasil & Nilai","shortLabel":"Hasil & Nilai","portal":"admin","group":"Penilaian","roles":["Admin","Guru"],"placements":{"mobileHomeGrid":true,"desktopMasterDock":true,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/hasil-nilai.webp","svgTile":"menu-icons/svg-tiles/hasil-nilai.svg","svgGlyph":"menu-icons/svg-glyphs/hasil-nilai.svg","faClass":"fas fa-award"},"fallbackStyle":{"className":"icon-grad-purple","gradientFrom":"#9333ea","gradientTo":"#7e22ce","angleDeg":145,"iconColor":"#fef08a","shadow":"rgba(147, 51, 234, 0.38)","accentHex":"#9333ea"},"visualSpec3D":"Piala juara 3D emas bertumpuan ungu di depan dua kartu lembar nilai ungu dan kuning berkilau"},{"order":8,"slug":"statistik-nilai","tabKey":"dash-statistik","label":"Statistik Nilai","shortLabel":"Statistik Nilai","portal":"admin","group":"Penilaian","roles":["Admin","Guru"],"placements":{"mobileHomeGrid":true,"desktopMasterDock":true,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/statistik-nilai.webp","svgTile":"menu-icons/svg-tiles/statistik-nilai.svg","svgGlyph":"menu-icons/svg-glyphs/statistik-nilai.svg","faClass":"fas fa-chart-line"},"fallbackStyle":{"className":"icon-grad-blue","gradientFrom":"#2563eb","gradientTo":"#1d4ed8","angleDeg":145,"iconColor":"#fef08a","shadow":"rgba(37, 99, 235, 0.38)","accentHex":"#2563eb"},"visualSpec3D":"Grafik batang 3D warna-warni (pink, oranye, kuning, hijau) di atas alas biru dengan garis panah naik biru"},{"order":9,"slug":"nilai-praktek","tabKey":"dash-praktek","label":"Nilai Praktek","shortLabel":"Nilai Praktek","portal":"admin","group":"Penilaian","roles":["Admin","Guru"],"placements":{"mobileHomeGrid":true,"desktopMasterDock":true,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/nilai-praktek.webp","svgTile":"menu-icons/svg-tiles/nilai-praktek.svg","svgGlyph":"menu-icons/svg-glyphs/nilai-praktek.svg","faClass":"fas fa-flask"},"fallbackStyle":{"className":"icon-grad-red","gradientFrom":"#e11d48","gradientTo":"#be123c","angleDeg":145,"iconColor":"#fef08a","shadow":"rgba(225, 29, 72, 0.38)","accentHex":"#e11d48"},"visualSpec3D":"Labu Erlenmeyer 3D berisi cairan magenta berbuih di samping penggaris skala periwinkle"},{"order":10,"slug":"e-raport","tabKey":"dash-eraport","label":"E-Raport","shortLabel":"E-Raport","portal":"admin","group":"Penilaian","roles":["Admin"],"placements":{"mobileHomeGrid":true,"desktopMasterDock":true,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/e-raport.webp","svgTile":"menu-icons/svg-tiles/e-raport.svg","svgGlyph":"menu-icons/svg-glyphs/e-raport.svg","faClass":"fas fa-certificate"},"fallbackStyle":{"className":"icon-grad-sky","gradientFrom":"#0284c7","gradientTo":"#0369a1","angleDeg":145,"iconColor":"#fef08a","shadow":"rgba(2, 132, 199, 0.38)","accentHex":"#0284c7"},"visualSpec3D":"Buku raport 3D biru cerah berpita pembatas merah dengan bintang emas besar di sampul & kilau sudut atas"},{"order":11,"slug":"data-master","tabKey":"dash-master-data","label":"Data Master","shortLabel":"Data Master","portal":"admin","group":"Pengaturan","roles":["Admin"],"placements":{"mobileHomeGrid":true,"desktopMasterDock":true,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/data-master.webp","svgTile":"menu-icons/svg-tiles/data-master.svg","svgGlyph":"menu-icons/svg-glyphs/data-master.svg","faClass":"fas fa-school"},"fallbackStyle":{"className":"icon-grad-brown","gradientFrom":"#9a3412","gradientTo":"#7c2d12","angleDeg":145,"iconColor":"#fed7aa","shadow":"rgba(154, 52, 18, 0.38)","accentHex":"#d97706"},"visualSpec3D":"Gedung sekolah 3D krem-terakota berbendera oranye & jam dinding, didampingi tumpukan dokumen biru"},{"order":12,"slug":"manajemen-user","tabKey":"dash-users","label":"Manajemen User","shortLabel":"Manajemen User","portal":"admin","group":"Pengaturan","roles":["Admin"],"placements":{"mobileHomeGrid":true,"desktopMasterDock":true,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/manajemen-user.webp","svgTile":"menu-icons/svg-tiles/manajemen-user.svg","svgGlyph":"menu-icons/svg-glyphs/manajemen-user.svg","faClass":"fas fa-user-graduate"},"fallbackStyle":{"className":"icon-grad-indigo","gradientFrom":"#4f46e5","gradientTo":"#4338ca","angleDeg":145,"iconColor":"#fef08a","shadow":"rgba(79, 70, 229, 0.38)","accentHex":"#4f46e5"},"visualSpec3D":"Dua avatar 3D (guru berkacamata berdasi emas & siswa berbaju biru) dengan roda gigi ungu-biru"},{"order":13,"slug":"konfigurasi","tabKey":"dash-config","label":"Konfigurasi Sistem","shortLabel":"Konfigurasi","portal":"admin","group":"Pengaturan","roles":["Admin"],"placements":{"mobileHomeGrid":true,"desktopMasterDock":true,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/konfigurasi.webp","svgTile":"menu-icons/svg-tiles/konfigurasi.svg","svgGlyph":"menu-icons/svg-glyphs/konfigurasi.svg","faClass":"fas fa-sliders-h"},"fallbackStyle":{"className":"icon-grad-slate","gradientFrom":"#475569","gradientTo":"#334155","angleDeg":145,"iconColor":"#fef08a","shadow":"rgba(71, 85, 105, 0.38)","accentHex":"#475569"},"visualSpec3D":"Panel squircle indigo berisi 3 slider warna (hijau, kuning, pink) dengan 2 roda gigi oranye & emerald"},{"order":14,"slug":"database-tools","tabKey":"dash-db-tools","label":"Database Tools","shortLabel":"Database Tools","portal":"admin","group":"Pengaturan","roles":["Admin"],"placements":{"mobileHomeGrid":true,"desktopMasterDock":true,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/database-tools.webp","svgTile":"menu-icons/svg-tiles/database-tools.svg","svgGlyph":"menu-icons/svg-glyphs/database-tools.svg","faClass":"fas fa-server"},"fallbackStyle":{"className":"icon-grad-cyan","gradientFrom":"#0891b2","gradientTo":"#0e7490","angleDeg":145,"iconColor":"#fef08a","shadow":"rgba(8, 145, 178, 0.38)","accentHex":"#0891b2"},"visualSpec3D":"Dua silinder database 3D (biru-cyan & hijau-teal) saling terhubung kabel pipa navy di bawah"},{"order":15,"slug":"database-cluster","tabKey":"dash-db-clusters","label":"Database Cluster","shortLabel":"Database Cluster","portal":"admin","group":"Pengaturan","roles":["Admin"],"placements":{"mobileHomeGrid":true,"desktopMasterDock":true,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/database-cluster.webp","svgTile":"menu-icons/svg-tiles/database-cluster.svg","svgGlyph":"menu-icons/svg-glyphs/database-cluster.svg","faClass":"fas fa-network-wired"},"fallbackStyle":{"className":"icon-grad-purple","gradientFrom":"#9333ea","gradientTo":"#7e22ce","angleDeg":145,"iconColor":"#fef08a","shadow":"rgba(147, 51, 234, 0.38)","accentHex":"#7c3aed"},"visualSpec3D":"Rack server pusat 3-lapis navy ber-LED warna terhubung ke 6 node cluster ungu di sekeliling"},{"order":16,"slug":"asisten-ai","tabKey":"dash-assistant","label":"Asisten ExamON AI","shortLabel":"Asisten AI","portal":"admin","group":"AI & Utilitas","roles":["Admin"],"placements":{"mobileHomeGrid":true,"desktopMasterDock":true,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/asisten-ai.webp","svgTile":"menu-icons/svg-tiles/asisten-ai.svg","svgGlyph":"menu-icons/svg-glyphs/asisten-ai.svg","faClass":"fas fa-robot"},"fallbackStyle":{"className":"icon-grad-purple","gradientFrom":"#9333ea","gradientTo":"#7e22ce","angleDeg":145,"iconColor":"#fef08a","shadow":"rgba(147, 51, 234, 0.38)","accentHex":"#7c3aed"},"visualSpec3D":"Robot maskot 3D ungu glossy bermata cyan bersinar, antena bola emas & dua bintang kilau emas"},{"order":17,"slug":"qr-database","tabKey":"dash-qr-connection","label":"QR Database Siswa","shortLabel":"QR Database","portal":"admin","group":"Koneksi & Akun","roles":["Admin","Guru"],"placements":{"mobileHomeGrid":true,"desktopMasterDock":true,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/qr-database.webp","svgTile":"menu-icons/svg-tiles/qr-database.svg","svgGlyph":"menu-icons/svg-glyphs/qr-database.svg","faClass":"fas fa-qrcode"},"fallbackStyle":{"className":"icon-grad-amber","gradientFrom":"#d97706","gradientTo":"#b45309","angleDeg":145,"iconColor":"#fefce8","shadow":"rgba(217, 119, 6, 0.38)","accentHex":"#d97706"},"visualSpec3D":"Kartu QR Code 3D navy dalam bingkai sudut biru terang dengan ikon profil siswa biru-oranye di tengah"},{"order":18,"slug":"web-browser","tabKey":"dash-browser","label":"Web Browser","shortLabel":"Web Browser","portal":"admin","group":"Koneksi & Akun","roles":["Admin","Guru"],"placements":{"mobileHomeGrid":false,"desktopMasterDock":true,"mobileBottomNav":true},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/web-browser.webp","svgTile":"menu-icons/svg-tiles/web-browser.svg","svgGlyph":"menu-icons/svg-glyphs/web-browser.svg","faClass":"fas fa-globe"},"fallbackStyle":{"className":"icon-grad-orange","gradientFrom":"#ea580c","gradientTo":"#c2410c","angleDeg":145,"iconColor":"#fef9c3","shadow":"rgba(234, 88, 12, 0.38)","accentHex":"#b45309"},"visualSpec3D":"Bola dunia (globe) 3D oranye-amber hangat dengan relief benua timbul warna persik lembut"},{"order":19,"slug":"profil-saya","tabKey":"dash-profil","label":"Profil Saya","shortLabel":"Profil Saya","portal":"admin","group":"Koneksi & Akun","roles":["Admin","Guru"],"placements":{"mobileHomeGrid":false,"desktopMasterDock":true,"mobileBottomNav":true},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/profil-saya.webp","svgTile":"menu-icons/svg-tiles/profil-saya.svg","svgGlyph":"menu-icons/svg-glyphs/profil-saya.svg","faClass":"fas fa-user-circle"},"fallbackStyle":{"className":"icon-grad-emerald","gradientFrom":"#059669","gradientTo":"#047857","angleDeg":145,"iconColor":"#fef08a","shadow":"rgba(5, 150, 105, 0.38)","accentHex":"#059669"},"visualSpec3D":"Kartu identitas (ID Card) 3D putih berkepala emas & klip biru di atas lingkaran latar hijau emerald"},{"order":20,"slug":"siswa-ruang-ujian","tabKey":"ruang","label":"Ruang Ujian","shortLabel":"Ruang Ujian","portal":"student","group":"Menu Utama Siswa","roles":["Siswa"],"placements":{"mobileHomeGrid":true,"desktopMasterDock":true,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/siswa-ruang-ujian.webp","svgTile":"menu-icons/svg-tiles/siswa-ruang-ujian.svg","svgGlyph":"menu-icons/svg-glyphs/siswa-ruang-ujian.svg","faClass":"fas fa-laptop-code"},"fallbackStyle":{"className":"student-grad-indigo","gradientFrom":"#4f46e5","gradientTo":"#3730a3","angleDeg":135,"iconColor":"#ffffff","shadow":"rgba(79, 70, 229, 0.35)","accentHex":"#4f46e5"},"visualSpec3D":"Laptop 3D indigo-ungu dengan kertas soal bertuliskan UJIAN keluar dari layar, simbol </>, centang & kilau emas"},{"order":21,"slug":"siswa-jadwal-ujian","tabKey":"jadwal","label":"Jadwal Ujian","shortLabel":"Jadwal Ujian","portal":"student","group":"Menu Utama Siswa","roles":["Siswa"],"placements":{"mobileHomeGrid":true,"desktopMasterDock":true,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/siswa-jadwal-ujian.webp","svgTile":"menu-icons/svg-tiles/siswa-jadwal-ujian.svg","svgGlyph":"menu-icons/svg-glyphs/siswa-jadwal-ujian.svg","faClass":"fas fa-calendar-alt"},"fallbackStyle":{"className":"student-grad-emerald","gradientFrom":"#059669","gradientTo":"#047857","angleDeg":135,"iconColor":"#ffffff","shadow":"rgba(5, 150, 105, 0.35)","accentHex":"#059669"},"visualSpec3D":"Kalender 3D hijau tua dengan kotak tanggal hijau muda, badge centang hijau & jam beker kuning di kiri bawah"},{"order":22,"slug":"siswa-riwayat","tabKey":"riwayat","label":"Riwayat Ujian","shortLabel":"Riwayat","portal":"student","group":"Menu Utama Siswa","roles":["Siswa"],"placements":{"mobileHomeGrid":true,"desktopMasterDock":true,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/siswa-riwayat.webp","svgTile":"menu-icons/svg-tiles/siswa-riwayat.svg","svgGlyph":"menu-icons/svg-glyphs/siswa-riwayat.svg","faClass":"fas fa-history"},"fallbackStyle":{"className":"student-grad-amber","gradientFrom":"#d97706","gradientTo":"#b45309","angleDeg":135,"iconColor":"#ffffff","shadow":"rgba(217, 119, 6, 0.35)","accentHex":"#d97706"},"visualSpec3D":"Stopwatch 3D oranye-cokelat hangat dengan panah putar balik riwayat & lembar catatan di belakangnya"},{"order":23,"slug":"siswa-tata-tertib","tabKey":"tatib","label":"Tata Tertib","shortLabel":"Tata Tertib","portal":"student","group":"Menu Utama Siswa","roles":["Siswa"],"placements":{"mobileHomeGrid":true,"desktopMasterDock":true,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":"menu-icons/webp/siswa-tata-tertib.webp","svgTile":"menu-icons/svg-tiles/siswa-tata-tertib.svg","svgGlyph":"menu-icons/svg-glyphs/siswa-tata-tertib.svg","faClass":"fas fa-shield-alt"},"fallbackStyle":{"className":"student-grad-violet","gradientFrom":"#7c3aed","gradientTo":"#6d28d9","angleDeg":135,"iconColor":"#ffffff","shadow":"rgba(124, 58, 237, 0.35)","accentHex":"#7c3aed"},"visualSpec3D":"Perisai 3D ungu berdaftar aturan centang emas di tengah & palu sidang ungu di kanan bawah"},{"order":24,"slug":"jurnal-guru","tabKey":"dash-jurnal","label":"Jurnal Guru","shortLabel":"Jurnal Guru","portal":"admin","group":"Sekunder / Opsional","roles":["Admin","Guru"],"placements":{"mobileHomeGrid":false,"desktopMasterDock":false,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":null,"svgTile":"menu-icons/svg-tiles/jurnal-guru.svg","svgGlyph":"menu-icons/svg-glyphs/jurnal-guru.svg","faClass":"fas fa-book-reader"},"fallbackStyle":{"className":"icon-grad-cyan","gradientFrom":"#0891b2","gradientTo":"#0e7490","angleDeg":145,"iconColor":"#fef08a","shadow":"rgba(8, 145, 178, 0.38)","accentHex":"#0891b2"},"visualSpec3D":"Gunakan fallback squircle cyan (atau buat ikon 3D buku catatan mengajar teal-cyan + pena)"},{"order":25,"slug":"penilaian-tugas","tabKey":"dash-tugas","label":"Penilaian Tugas","shortLabel":"Penilaian Tugas","portal":"admin","group":"Sekunder / Opsional","roles":["Admin","Guru"],"placements":{"mobileHomeGrid":false,"desktopMasterDock":false,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":null,"svgTile":"menu-icons/svg-tiles/penilaian-tugas.svg","svgGlyph":"menu-icons/svg-glyphs/penilaian-tugas.svg","faClass":"fas fa-tasks"},"fallbackStyle":{"className":"icon-grad-purple","gradientFrom":"#9333ea","gradientTo":"#7e22ce","angleDeg":145,"iconColor":"#fef08a","shadow":"rgba(147, 51, 234, 0.38)","accentHex":"#9333ea"},"visualSpec3D":"Gunakan fallback squircle ungu (atau buat ikon 3D checklist tugas ungu + tanda centang emas)"},{"order":26,"slug":"kode-lisensi","tabKey":"dash-license","label":"Kode Lisensi","shortLabel":"Kode Lisensi","portal":"admin","group":"Sekunder / Opsional","roles":["Admin"],"placements":{"mobileHomeGrid":false,"desktopMasterDock":false,"mobileBottomNav":false},"hasLockBadge":false,"assets":{"webp3D":null,"svgTile":"menu-icons/svg-tiles/kode-lisensi.svg","svgGlyph":"menu-icons/svg-glyphs/kode-lisensi.svg","faClass":"fas fa-key"},"fallbackStyle":{"className":"icon-grad-amber","gradientFrom":"#d97706","gradientTo":"#b45309","angleDeg":145,"iconColor":"#fefce8","shadow":"rgba(217, 119, 6, 0.38)","accentHex":"#d97706"},"visualSpec3D":"Gunakan fallback squircle amber (atau buat ikon 3D kunci emas berkilau + segel sertifikat)"}]};
+    const ICON_MAP = {"iconFontLibrary":{"name":"Font Awesome Free","version":"6.4.0","sourceCss":"web ExamON/css/all.min.css","webfonts":["fa-solid-900.woff2","fa-solid-900.ttf","fa-regular-400.woff2","fa-regular-400.ttf","fa-brands-400.woff2","fa-brands-400.ttf"],"totalUniqueClassesInCodebase":302},"spriteFile":"ui-icons/icons-sprite.svg","systemIcons":[{"id":"icon-home","name":"home","category":"Navigation","faClass":"fas fa-home","svgFile":"ui-icons/system/home.svg","usage":"Bottom Dock Beranda, Master Dock Home"},{"id":"icon-globe","name":"globe","category":"Navigation","faClass":"fas fa-globe","svgFile":"ui-icons/system/globe.svg","usage":"Bottom Dock Web Browser, Portal Cloudflare"},{"id":"icon-user-circle","name":"user-circle","category":"Navigation","faClass":"fas fa-user-circle","svgFile":"ui-icons/system/user-circle.svg","usage":"Bottom Dock Profil, Header Profile"},{"id":"icon-sign-out","name":"sign-out","category":"Navigation","faClass":"fas fa-sign-out-alt","svgFile":"ui-icons/system/sign-out.svg","usage":"Bottom Dock Keluar, Header Logout, Dock Logout"},{"id":"icon-sign-in","name":"sign-in","category":"Navigation","faClass":"fas fa-sign-in-alt","svgFile":"ui-icons/system/sign-in.svg","usage":"Login CTA Button"},{"id":"icon-columns","name":"columns","category":"Navigation","faClass":"fas fa-columns","svgFile":"ui-icons/system/columns.svg","usage":"Toggle Split-Screen Master Dock (Layar Lebar)"},{"id":"icon-th-large","name":"th-large","category":"Navigation","faClass":"fas fa-th-large","svgFile":"ui-icons/system/th-large.svg","usage":"Menu Aplikasi Header, Exam Nav Drawer FAB"},{"id":"icon-arrow-left","name":"arrow-left","category":"Navigation","faClass":"fas fa-arrow-left","svgFile":"ui-icons/system/arrow-left.svg","usage":"Back Button, Soal Sebelumnya, Beranda Penuh"},{"id":"icon-arrow-right","name":"arrow-right","category":"Navigation","faClass":"fas fa-arrow-right","svgFile":"ui-icons/system/arrow-right.svg","usage":"Next Button, Soal Selanjutnya, Footer Link"},{"id":"icon-chevron-down","name":"chevron-down","category":"Navigation","faClass":"fas fa-chevron-down","svgFile":"ui-icons/system/chevron-down.svg","usage":"Sidebar Dropdown, Ranking Accordion Toggle"},{"id":"icon-chevron-right","name":"chevron-right","category":"Navigation","faClass":"fas fa-chevron-right","svgFile":"ui-icons/system/chevron-right.svg","usage":"List Row Disclosure, Grading Next Student"},{"id":"icon-chevron-left","name":"chevron-left","category":"Navigation","faClass":"fas fa-chevron-left","svgFile":"ui-icons/system/chevron-left.svg","usage":"Grading Prev Student, Carousel Prev"},{"id":"icon-graduation-cap","name":"graduation-cap","category":"Brand & Roles","faClass":"fas fa-graduation-cap","svgFile":"ui-icons/system/graduation-cap.svg","usage":"Header Brand Icon, Menu Utama Heading"},{"id":"icon-user-graduate","name":"user-graduate","category":"Brand & Roles","faClass":"fas fa-user-graduate","svgFile":"ui-icons/system/user-graduate.svg","usage":"Role Siswa Badge, Student Hero Watermark"},{"id":"icon-chalkboard-teacher","name":"chalkboard-teacher","category":"Brand & Roles","faClass":"fas fa-chalkboard-teacher","svgFile":"ui-icons/system/chalkboard-teacher.svg","usage":"Role Guru / Admin Login & Onboarding"},{"id":"icon-user-shield","name":"user-shield","category":"Brand & Roles","faClass":"fas fa-user-shield","svgFile":"ui-icons/system/user-shield.svg","usage":"Mode Akses Admin, Kebijakan Privasi"},{"id":"icon-users","name":"users","category":"Brand & Roles","faClass":"fas fa-users","svgFile":"ui-icons/system/users.svg","usage":"Kelas Badges, Jumlah Peserta"},{"id":"icon-bell","name":"bell","category":"Header & Controls","faClass":"fas fa-bell","svgFile":"ui-icons/system/bell.svg","usage":"Admin Notification Bell"},{"id":"icon-qrcode","name":"qrcode","category":"Header & Controls","faClass":"fas fa-qrcode","svgFile":"ui-icons/system/qrcode.svg","usage":"QR Database Button, Onboarding Scan Badge"},{"id":"icon-camera","name":"camera","category":"Header & Controls","faClass":"fas fa-camera","svgFile":"ui-icons/system/camera.svg","usage":"Onboarding Scan Kamera QR"},{"id":"icon-plus","name":"plus","category":"Actions","faClass":"fas fa-plus","svgFile":"ui-icons/system/plus.svg","usage":"Tambah Data / Tambah Soal / Buat Jadwal"},{"id":"icon-save","name":"save","category":"Actions","faClass":"fas fa-save","svgFile":"ui-icons/system/save.svg","usage":"Simpan Perubahan / Simpan Nilai"},{"id":"icon-edit","name":"edit","category":"Actions","faClass":"fas fa-pen-to-square","svgFile":"ui-icons/system/edit.svg","usage":"Edit Item / Koreksi"},{"id":"icon-trash","name":"trash","category":"Actions","faClass":"fas fa-trash-alt","svgFile":"ui-icons/system/trash.svg","usage":"Hapus Item / Hapus Gambar"},{"id":"icon-search","name":"search","category":"Actions","faClass":"fas fa-search","svgFile":"ui-icons/system/search.svg","usage":"Pencarian Siswa / Bank Soal / Ranking"},{"id":"icon-filter","name":"filter","category":"Actions","faClass":"fas fa-filter","svgFile":"ui-icons/system/filter.svg","usage":"Filter Jenjang / Kelas / Mapel"},{"id":"icon-sync","name":"sync","category":"Actions","faClass":"fas fa-sync-alt","svgFile":"ui-icons/system/sync.svg","usage":"Refresh Dashboard / Sinkronisasi Data"},{"id":"icon-copy","name":"copy","category":"Actions","faClass":"fas fa-copy","svgFile":"ui-icons/system/copy.svg","usage":"Salin Link / Token / Soal"},{"id":"icon-download","name":"download","category":"Actions","faClass":"fas fa-download","svgFile":"ui-icons/system/download.svg","usage":"Unduh File / Pasang PWA"},{"id":"icon-cloud-upload","name":"cloud-upload","category":"Actions","faClass":"fas fa-cloud-upload-alt","svgFile":"ui-icons/system/cloud-upload.svg","usage":"Upload Dropzone, Cloud Sync"},{"id":"icon-print","name":"print","category":"Actions","faClass":"fas fa-print","svgFile":"ui-icons/system/print.svg","usage":"Cetak Kartu / Berita Acara / Nilai"},{"id":"icon-eye","name":"eye","category":"Actions","faClass":"fas fa-eye","svgFile":"ui-icons/system/eye.svg","usage":"Pratinjau Soal / Show Password"},{"id":"icon-eye-slash","name":"eye-slash","category":"Actions","faClass":"fas fa-eye-slash","svgFile":"ui-icons/system/eye-slash.svg","usage":"Hide Password"},{"id":"icon-paper-plane","name":"paper-plane","category":"Actions","faClass":"fas fa-paper-plane","svgFile":"ui-icons/system/paper-plane.svg","usage":"Kirim Laporan / Kirim Pesan"},{"id":"icon-times","name":"times","category":"Actions","faClass":"fas fa-times","svgFile":"ui-icons/system/times.svg","usage":"Tutup Modal / Batal / Clear Search"},{"id":"icon-check","name":"check","category":"Actions","faClass":"fas fa-check","svgFile":"ui-icons/system/check.svg","usage":"Selesai Ujian / Konfirmasi"},{"id":"icon-check-circle","name":"check-circle","category":"Status","faClass":"fas fa-check-circle","svgFile":"ui-icons/system/check-circle.svg","usage":"Status Aktif / Selesai / Simpan Otomatis"},{"id":"icon-exclamation-triangle","name":"exclamation-triangle","category":"Status","faClass":"fas fa-exclamation-triangle","svgFile":"ui-icons/system/exclamation-triangle.svg","usage":"Peringatan Koneksi / Warning Alert"},{"id":"icon-info-circle","name":"info-circle","category":"Status","faClass":"fas fa-info-circle","svgFile":"ui-icons/system/info-circle.svg","usage":"Info Box / Tooltip"},{"id":"icon-spinner","name":"spinner","category":"Status","faClass":"fas fa-circle-notch","svgFile":"ui-icons/system/spinner.svg","usage":"Loading Spinner (animate-spin)"},{"id":"icon-lock","name":"lock","category":"Security & Exam","faClass":"fas fa-lock","svgFile":"ui-icons/system/lock.svg","usage":"Lock Feature Badge, Password Input, Gatekeeper"},{"id":"icon-lock-open","name":"lock-open","category":"Security & Exam","faClass":"fas fa-lock-open","svgFile":"ui-icons/system/lock-open.svg","usage":"PIN Sesi Ujian, Unlock Ruang"},{"id":"icon-shield-halved","name":"shield-halved","category":"Security & Exam","faClass":"fas fa-shield-halved","svgFile":"ui-icons/system/shield-halved.svg","usage":"Anti-Cheat Badge, Security Indicator"},{"id":"icon-stopwatch","name":"stopwatch","category":"Security & Exam","faClass":"fas fa-stopwatch","svgFile":"ui-icons/system/stopwatch.svg","usage":"Timer Ujian Capsule"},{"id":"icon-wifi","name":"wifi","category":"Security & Exam","faClass":"fas fa-wifi","svgFile":"ui-icons/system/wifi.svg","usage":"Offline Banner & Network Status"},{"id":"icon-play","name":"play","category":"Media & Exam","faClass":"fas fa-play","svgFile":"ui-icons/system/play.svg","usage":"Audio/Video Play Button, Status Sesi Aktif"},{"id":"icon-pause","name":"pause","category":"Media & Exam","faClass":"fas fa-pause","svgFile":"ui-icons/system/pause.svg","usage":"Audio/Video Pause Button"},{"id":"icon-trophy","name":"trophy","category":"Gamification & AI","faClass":"fas fa-trophy","svgFile":"ui-icons/system/trophy.svg","usage":"Papan Ranking Heading"},{"id":"icon-crown","name":"crown","category":"Gamification & AI","faClass":"fas fa-crown","svgFile":"ui-icons/system/crown.svg","usage":"Juara 1 Podium Crown (crownFloat)"},{"id":"icon-sparkles","name":"sparkles","category":"Gamification & AI","faClass":"fas fa-wand-magic-sparkles","svgFile":"ui-icons/system/sparkles.svg","usage":"ExamON AI Creator / Smart Generator"},{"id":"icon-bug","name":"bug","category":"Utilities","faClass":"fas fa-bug","svgFile":"ui-icons/system/bug.svg","usage":"Floating Bug Report FAB & Modal Header"},{"id":"icon-file-document","name":"file-document","category":"Documents","faClass":"fas fa-file-word","svgFile":"ui-icons/system/file-document.svg","usage":"Cetak Word / Ekspor PDF / Excel"}],"ornamentIcons":[{"name":"star-4point","file":"ui-icons/ornaments/star-4point.svg"},{"name":"star-5point","file":"ui-icons/ornaments/star-5point.svg"},{"name":"star-hadith","file":"ui-icons/ornaments/star-hadith.svg"},{"name":"islamic-octagram-pattern","file":"ui-icons/ornaments/islamic-octagram-pattern.svg"},{"name":"logo-layers-fallback","file":"ui-icons/ornaments/logo-layers-fallback.svg"},{"name":"shield-security","file":"ui-icons/ornaments/shield-security.svg"},{"name":"gallery-photo","file":"ui-icons/ornaments/gallery-photo.svg"},{"name":"chevron-back","file":"ui-icons/ornaments/chevron-back.svg"},{"name":"arrow-right-cta","file":"ui-icons/ornaments/arrow-right-cta.svg"},{"name":"select-chevron","file":"ui-icons/ornaments/select-chevron.svg"},{"name":"text-dir-ltr","file":"ui-icons/ornaments/text-dir-ltr.svg"},{"name":"text-dir-rtl","file":"ui-icons/ornaments/text-dir-rtl.svg"},{"name":"warning-triangle","file":"ui-icons/ornaments/warning-triangle.svg"},{"name":"whatsapp-brand","file":"ui-icons/ornaments/whatsapp-brand.svg"}]};
+    const SWATCHES = [
+      { name: 'Indigo 600 (Primary)', val: '#4f46e5' },
+      { name: 'Indigo 700 (Hover)', val: '#4338ca' },
+      { name: 'Indigo 950 (Deep)', val: '#1e1b4b' },
+      { name: 'Royal Exam Header', val: '#2b369e' },
+      { name: 'Blue 600 (Info/Active)', val: '#2563eb' },
+      { name: 'Violet 600 (AI Accent)', val: '#7c3aed' },
+      { name: 'Gold 600 (Brand On)', val: '#d97706' },
+      { name: 'Gold 400 (Ornament)', val: '#fbbf24' },
+      { name: 'Emerald 600 (Success)', val: '#059669' },
+      { name: 'Rose 600 (Danger)', val: '#e11d48' },
+      { name: 'Slate 50 (Canvas)', val: '#f8fafc' },
+      { name: 'Slate 200 (Border)', val: '#e2e8f0' },
+      { name: 'Slate 700 (Body)', val: '#334155' },
+      { name: 'Slate 900 (Dark BG)', val: '#0f172a' }
+    ];
+
+    document.getElementById('swatch-grid').innerHTML = SWATCHES.map(s =>
+      '<div class="ds-swatch"><div class="ds-swatch-color" style="background:' + s.val + ';"></div>' +
+      '<div class="ds-swatch-meta"><strong>' + s.name + '</strong><code>' + s.val + '</code></div></div>'
+    ).join('');
+
+    let currentMode = 'webp';
+    function renderTile(item) {
+      let iconHtml = '';
+      if (currentMode === 'webp' && item.assets.webp3D) {
+        iconHtml = '<div class="ex-menu-icon ex-menu-icon--webp"><img src="../' + item.assets.webp3D + '" alt="' + item.label + '"></div>';
+      } else if (currentMode === 'svg-glyph') {
+        iconHtml = '<div class="ex-menu-icon" style="background:#eef2ff;color:' + item.fallbackStyle.accentHex + ';border:1px solid #c7d2fe;"><img src="../' + item.assets.svgGlyph + '" width="24" height="24" alt="' + item.label + '"></div>';
+      } else {
+        iconHtml = '<div class="ex-menu-icon" style="width:54px;height:54px;padding:0;background:transparent;"><img src="../' + item.assets.svgTile + '" width="54" height="54" alt="' + item.label + '" style="width:100%;height:100%;display:block;border-radius:14px;box-shadow:0 6px 14px -3px ' + item.fallbackStyle.shadow + ';"></div>';
+      }
+      const lockHtml = item.hasLockBadge ? '<span class="ex-menu-lock-badge" title="Opsional Terkunci"><img src="../ui-icons/system/lock.svg" width="11" height="11" alt="Lock"></span>' : '';
+      return '<div class="ex-menu-item" title="' + item.tabKey + ' (' + item.assets.faClass + ')">' + lockHtml + iconHtml + '<span class="ex-menu-label">' + item.shortLabel + '</span></div>';
+    }
+
+    function renderMenus() {
+      document.getElementById('grid-admin').innerHTML = MANIFEST.items.filter(x => x.portal === 'admin' && x.assets.webp3D).map(renderTile).join('');
+      document.getElementById('grid-student').innerHTML = MANIFEST.items.filter(x => x.portal === 'student').map(renderTile).join('');
+      document.getElementById('grid-secondary').innerHTML = MANIFEST.items.filter(x => x.portal === 'admin' && !x.assets.webp3D).map(renderTile).join('');
+    }
+    window.setIconMode = function(m) {
+      currentMode = m;
+      ['webp', 'svg-tile', 'svg-glyph'].forEach(k => document.getElementById('mode-' + k).classList.toggle('active', k === m));
+      renderMenus();
+    };
+    renderMenus();
+
+    document.getElementById('system-icons-grid').innerHTML = ICON_MAP.systemIcons.map(ic =>
+      '<div class="ds-icon-card" title="' + ic.usage + '"><img src="../' + ic.svgFile + '" alt="' + ic.name + '"><span>' + ic.name + '</span><code>' + ic.faClass + '</code></div>'
+    ).join('');
+
+    document.getElementById('ornament-icons-grid').innerHTML = ICON_MAP.ornamentIcons.map(o =>
+      '<div class="ds-icon-card" style="background:' + (o.name.includes('islamic') || o.name.includes('star') ? '#1e1b4b;color:#fde68a' : '#fff') + ';"><img src="../' + o.file + '" alt="' + o.name + '" style="width:32px;height:32px;"><span style="color:inherit;">' + o.name + '</span></div>'
+    ).join('');
+  </script>
+</body>
+</html>
